@@ -1,0 +1,18 @@
+#pragma once
+
+#include "gehenna/adel/backend.h"
+#include "gehenna/adel/backend_registry.h"
+#include "gehenna/adel/efx/scva_efx_transition.h"
+#include "gehenna/adel/efx/scva_efx_transition_renderer.h"
+#include "gehenna/adel/efx/scva_complex_effects.h"
+#include "gehenna/adel/efx/scva_composite_preview.h"
+#include "gehenna/adel/efx/scva_enhancer.h"
+#include "gehenna/adel/efx/scva_enhancer_mixer.h"
+#include "gehenna/adel/efx/scva_insertion_routing.h"
+#include "gehenna/adel/midi_state.h"
+#include "gehenna/adel/native_rom.h"
+#include "gehenna/adel/native_rom_backend.h"
+#include "gehenna/adel/patch_catalog.h"
+#include "gehenna/adel/rack_profile.h"
+#include "gehenna/adel/render.h"
+#include "gehenna/adel/types.h"

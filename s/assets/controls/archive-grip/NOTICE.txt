@@ -1,0 +1,13 @@
+Archive grip fader artwork
+
+Saddle and Console cap geometry, procedural charcoal rubber and satin brass
+materials, ivory inlays, lighting and rendered UI artwork:
+Gergely Szalay / Gehenna 2035, 2026.
+
+These original application assets follow the application's AGPL-3.0-only
+terms. See the Application license page for the complete license.
+
+Blender 5.2.1 LTS baked the cap geometry into transparent PNGs. Blender is an
+artwork tool, not a runtime dependency. The accompanying manifest records the
+asset and source hashes. JUCE draws the recessed travel slots and a thin gold
+position trace; the one-pixel ivory inlay remains readable at native UI size.

@@ -1,0 +1,46 @@
+cmake_minimum_required(VERSION 3.8...3.30)
+
+configure_file(config.h.in config.h)
+
+add_library(emusc
+  chorus.cc
+  chorus.h
+  control_rom.cc
+  control_rom.h
+  envelope.cc
+  envelope.h
+  note.cc
+  note.h
+  params.h
+  part.cc
+  part.h
+  partial.cc
+  partial.h
+  pitch.cc
+  pitch.h
+  resampler.cc
+  resampler.h
+  reverb.cc
+  reverb.h
+  settings.cc
+  settings.h
+  svf.cc
+  svf.h
+  synth.cc
+  synth.h
+  system_effects.cc
+  system_effects.h
+  tva.cc
+  tva.h
+  tvf.cc
+  tvf.h
+  wave_generator.cc
+  wave_generator.h
+  wave_oscillator.cc
+  wave_oscillator.h
+  wave_rom.cc
+  wave_rom.h)
+
+target_compile_features(emusc PUBLIC cxx_std_17)
+target_include_directories(emusc PUBLIC "${CMAKE_CURRENT_BINARY_DIR}")
+set_target_properties(emusc PROPERTIES CXX_EXTENSIONS OFF VERSION ${CMAKE_PROJECT_VERSION} SOVERSION ${CMAKE_PROJECT_VERSION_MAJOR})

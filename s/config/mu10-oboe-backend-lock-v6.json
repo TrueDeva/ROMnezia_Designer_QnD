@@ -1,0 +1,125 @@
+{
+  "artifacts": [
+    {
+      "bytes": 1157,
+      "path": "../include/mu10_word_conversion.h",
+      "sha256": "76845596b5557a5f5024789b893ddb9c07e1456912bc2c07adce61d30ff1b6e8"
+    },
+    {
+      "bytes": 1528,
+      "path": "../src/word_conversion.c",
+      "sha256": "69649cd9c386e0b0fafbb1ddeb8e8d12517e90882dab674d7f10b47763f71efe"
+    },
+    {
+      "bytes": 3408,
+      "path": "CMakeLists.txt",
+      "sha256": "86b2ddaf9f25a9bc4aebdf13372b7e94a8f286aff2bec95d0fe8759951fe0b50"
+    },
+    {
+      "bytes": 22175,
+      "path": "README.md",
+      "sha256": "4cf8d6bd9a9b45fca5cf7d5dcada597fe19fa2e69d8f58fc9fcf571b2a3da1ce"
+    },
+    {
+      "bytes": 2231,
+      "path": "include/mu10_experimental_backend.h",
+      "sha256": "3d633591ff054ffa1528eb8ef1e778b0adfb603c7b7706adf576a72afd96a8ae"
+    },
+    {
+      "bytes": 1694,
+      "path": "include/mu10_experimental_dpcm.h",
+      "sha256": "bdc1cba2aa2a424bd28e6922ac2f0439e12ce51870b41992ff0cfb54d5943204"
+    },
+    {
+      "bytes": 2414,
+      "path": "include/mu10_experimental_envelope.h",
+      "sha256": "ed4d68410c494e6261e1d93e5a5c5a02fb65c3628df28fa61733606368065b72"
+    },
+    {
+      "bytes": 1615,
+      "path": "include/mu10_experimental_filter.h",
+      "sha256": "56673cf785cdfe251972d68efd121969e1b0fe1068c0952ecdfafdc5f1617e3a"
+    },
+    {
+      "bytes": 714,
+      "path": "include/mu10_experimental_pan.h",
+      "sha256": "d9ec2f222401f16822745f1042f14ea9c162e8704aef3614ec5c7ba0fb10afe2"
+    },
+    {
+      "bytes": 382,
+      "path": "include/mu10_experimental_pitch.h",
+      "sha256": "e211d2211535f93f295b15a07b009591f697f1e6a2d6c478090fe07ed31d04f9"
+    },
+    {
+      "bytes": 59470,
+      "path": "src/mu10_experimental_backend.cpp",
+      "sha256": "3c15772889457c46cf4dcb6287d481ba276b1394745bbb96321561b44f3f6164"
+    },
+    {
+      "bytes": 5342,
+      "path": "src/mu10_experimental_dpcm.c",
+      "sha256": "87b1033f92a4bd9760241b32bdeb3f35ee7a87108ca54cf2984dd1a914d64766"
+    },
+    {
+      "bytes": 7559,
+      "path": "src/mu10_experimental_envelope.c",
+      "sha256": "20a9a6aefce5ab51a10cf3e565d19f44c28d214e3ecdf0ab1f5f176e29cba008"
+    },
+    {
+      "bytes": 5489,
+      "path": "src/mu10_experimental_filter.c",
+      "sha256": "8d8553b3d18117fdf46705ffe15f728e07c3baea69222caf6fd3980e8b809a82"
+    },
+    {
+      "bytes": 856,
+      "path": "src/mu10_experimental_pan.c",
+      "sha256": "3f7c4c95b326bbeaa47746e6da0945111c09307b2caf3ab7387b47a7f436c2f4"
+    },
+    {
+      "bytes": 539,
+      "path": "src/mu10_experimental_pitch.c",
+      "sha256": "8317f2c1d66c868c1651ed7049e54eb42b9e9c8d78c5ab3ad50543c1a62c93d8"
+    },
+    {
+      "bytes": 3353,
+      "path": "../../../adel/include/gehenna/adel/native_rom.h",
+      "sha256": "c5d8a897e94c79adeff1d5e9e1d6d5e6765535e3a500eb7bf2c9d86e190ff2b9"
+    },
+    {
+      "bytes": 843,
+      "path": "../../../adel/include/gehenna/adel/yamaha_mu10_transform.h",
+      "sha256": "74ec2ffe06e798b053bdab2e3b8b91d7b1dc097196946c8bdd506f3d8c85cff0"
+    },
+    {
+      "bytes": 11651,
+      "path": "../../../adel/src/rom/native_rom.cpp",
+      "sha256": "e7c7c3f73e7a287c8a00d8bf4d36ecbf3650bcc0deff11b6a79c8e8709f37df5"
+    },
+    {
+      "bytes": 1742,
+      "path": "../../../adel/src/rom/yamaha_mu10_transform.c",
+      "sha256": "892e27d5e623b7a6585c6a009f9be7040672332d2672d24ccc07c5536662c0ad"
+    },
+    {
+      "bytes": 832,
+      "path": "include/mu10_experimental_lfo.h",
+      "sha256": "38fabec1f3bb481d7b91c246e8671e27858ffa8ed175f44251b98c7e904e74ee"
+    },
+    {
+      "bytes": 2542,
+      "path": "src/mu10_experimental_lfo.c",
+      "sha256": "efd1d2175983b608cf84345ef3b6bd12f877c4a37c28782ba25f76f8a89654bc"
+    },
+    {
+      "bytes": 19826,
+      "path": "data/oboe-settled-pitch-register-map-v1.json",
+      "sha256": "a090eb831772f5d9efd68155b5df66344c133e634cdb493e2c11f4739acee68c"
+    }
+  ],
+  "backendVersion": "mu10exp-qnd-piano-oboe-cc1-v0.3.15",
+  "qndAdaptation": "Compile additive native_rom and MU-10 transform helpers with the accepted QnD ADEL headers. Only the two new header files enter a build-local include directory; owner render.h and other ADEL changes are excluded.",
+  "revisionNote": "v0.3.13 updates per-key Oboe pitch words to fresh-reset settled MAME SWP00 writes for keys 12-107; 75 of 96 words changed, with key 62 F598\u2192F5F8. Includes the hash-bound settled-pitch map. Prior capsules remain unchanged.",
+  "rootRelativePath": "engine/backends/mu10/experimental",
+  "schemaVersion": 1,
+  "sourceDisposition": "read-only-software-reference-experiment"
+}

@@ -1,0 +1,2 @@
+# Keep the bytes in the corresponding-source manifest on checkout.
+* -text -filter -ident -working-tree-encoding

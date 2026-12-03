@@ -1,0 +1,1771 @@
+{
+  "schema": 1,
+  "patches": [
+    {
+      "id": "roland.mt32.old-v107.drums.factory",
+      "waveIds": [
+        "mt32-wave-0054",
+        "mt32-wave-0055",
+        "mt32-wave-0056",
+        "mt32-wave-0057",
+        "mt32-wave-0058",
+        "mt32-wave-0059",
+        "mt32-wave-0060",
+        "mt32-wave-0061",
+        "mt32-wave-0062",
+        "mt32-wave-0063",
+        "mt32-wave-0064",
+        "mt32-wave-0065",
+        "mt32-wave-0066",
+        "mt32-wave-0067",
+        "mt32-wave-0068",
+        "mt32-wave-0069",
+        "mt32-wave-0070",
+        "mt32-wave-0071",
+        "mt32-wave-0072",
+        "mt32-wave-0073",
+        "mt32-wave-0082",
+        "mt32-wave-0083"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc001",
+      "waveIds": [
+        "mt32-wave-0020",
+        "mt32-wave-0043"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc002",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc003",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc004",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc005",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc006",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc007",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc008",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc009",
+      "waveIds": [
+        "mt32-wave-0021",
+        "mt32-wave-0049"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc010",
+      "waveIds": [
+        "mt32-wave-0021"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc011",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc012",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc013",
+      "waveIds": [
+        "mt32-wave-0049"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc014",
+      "waveIds": [
+        "mt32-wave-0049",
+        "mt32-wave-0053"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc015",
+      "waveIds": [
+        "mt32-wave-0049"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc016",
+      "waveIds": [
+        "mt32-wave-0037",
+        "mt32-wave-0049"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc017",
+      "waveIds": [
+        "mt32-wave-0043"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc018",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc019",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc020",
+      "waveIds": [
+        "mt32-wave-0040"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc021",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc022",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc023",
+      "waveIds": [
+        "mt32-wave-0020",
+        "mt32-wave-0034"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc024",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc025",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc026",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc027",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc028",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc029",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc030",
+      "waveIds": [
+        "mt32-wave-0037",
+        "mt32-wave-0043"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc031",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc032",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc033",
+      "waveIds": [
+        "mt32-wave-0050"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc034",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc035",
+      "waveIds": [
+        "mt32-wave-0053"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc036",
+      "waveIds": [
+        "mt32-wave-0052"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc037",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc038",
+      "waveIds": [
+        "mt32-wave-0034",
+        "mt32-wave-0039"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc039",
+      "waveIds": [
+        "mt32-wave-0034",
+        "mt32-wave-0052"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc040",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc041",
+      "waveIds": [
+        "mt32-wave-0050"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc042",
+      "waveIds": [
+        "mt32-wave-0105"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc043",
+      "waveIds": [
+        "mt32-wave-0050"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc044",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc045",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc046",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc047",
+      "waveIds": [
+        "mt32-wave-0050"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc048",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc049",
+      "waveIds": [
+        "mt32-wave-0044",
+        "mt32-wave-0045"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc050",
+      "waveIds": [
+        "mt32-wave-0045"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc051",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc052",
+      "waveIds": [
+        "mt32-wave-0038",
+        "mt32-wave-0041"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc053",
+      "waveIds": [
+        "mt32-wave-0045",
+        "mt32-wave-0053"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc054",
+      "waveIds": [
+        "mt32-wave-0045"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc055",
+      "waveIds": [
+        "mt32-wave-0044",
+        "mt32-wave-0053"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc056",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc057",
+      "waveIds": [
+        "mt32-wave-0044"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc058",
+      "waveIds": [
+        "mt32-wave-0039",
+        "mt32-wave-0042"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc059",
+      "waveIds": [
+        "mt32-wave-0039",
+        "mt32-wave-0042"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc060",
+      "waveIds": [
+        "mt32-wave-0039"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc061",
+      "waveIds": [
+        "mt32-wave-0040"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc062",
+      "waveIds": [
+        "mt32-wave-0039",
+        "mt32-wave-0040"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc063",
+      "waveIds": [
+        "mt32-wave-0040"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc064",
+      "waveIds": [
+        "mt32-wave-0040"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc065",
+      "waveIds": [
+        "mt32-wave-0038"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc066",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc067",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc068",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc069",
+      "waveIds": [
+        "mt32-wave-0036",
+        "mt32-wave-0037"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc070",
+      "waveIds": [
+        "mt32-wave-0036",
+        "mt32-wave-0037"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc071",
+      "waveIds": [
+        "mt32-wave-0035",
+        "mt32-wave-0038"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc072",
+      "waveIds": [
+        "mt32-wave-0035"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc073",
+      "waveIds": [
+        "mt32-wave-0026",
+        "mt32-wave-0053"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc074",
+      "waveIds": [
+        "mt32-wave-0026"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc075",
+      "waveIds": [
+        "mt32-wave-0026"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc076",
+      "waveIds": [
+        "mt32-wave-0026"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc077",
+      "waveIds": [
+        "mt32-wave-0053"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc078",
+      "waveIds": [
+        "mt32-wave-0027",
+        "mt32-wave-0053"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc079",
+      "waveIds": [
+        "mt32-wave-0029",
+        "mt32-wave-0030"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc080",
+      "waveIds": [
+        "mt32-wave-0029",
+        "mt32-wave-0053"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc081",
+      "waveIds": [
+        "mt32-wave-0029"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc082",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc083",
+      "waveIds": [
+        "mt32-wave-0025"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc084",
+      "waveIds": [
+        "mt32-wave-0025"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc085",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc086",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc087",
+      "waveIds": [
+        "mt32-wave-0030"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc088",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc089",
+      "waveIds": [
+        "mt32-wave-0023"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc090",
+      "waveIds": [
+        "mt32-wave-0023"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc091",
+      "waveIds": [
+        "mt32-wave-0022"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc092",
+      "waveIds": [
+        "mt32-wave-0022"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc093",
+      "waveIds": [
+        "mt32-wave-0022"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc094",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc095",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc096",
+      "waveIds": [
+        "mt32-wave-0023",
+        "mt32-wave-0029"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc097",
+      "waveIds": [
+        "mt32-wave-0023",
+        "mt32-wave-0029"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc098",
+      "waveIds": [
+        "mt32-wave-0032",
+        "mt32-wave-0052"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc099",
+      "waveIds": [
+        "mt32-wave-0052"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc100",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc101",
+      "waveIds": [
+        "mt32-wave-0034",
+        "mt32-wave-0052"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc102",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc103",
+      "waveIds": [
+        "mt32-wave-0034",
+        "mt32-wave-0050"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc104",
+      "waveIds": [
+        "mt32-wave-0033"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc105",
+      "waveIds": [
+        "mt32-wave-0031",
+        "mt32-wave-0050"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc106",
+      "waveIds": [
+        "mt32-wave-0039"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc107",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc108",
+      "waveIds": [
+        "mt32-wave-0048",
+        "mt32-wave-0053"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc109",
+      "waveIds": [
+        "mt32-wave-0053"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc110",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc111",
+      "waveIds": [
+        "mt32-wave-0028",
+        "mt32-wave-0053"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc112",
+      "waveIds": [
+        "mt32-wave-0048"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc113",
+      "waveIds": [
+        "mt32-wave-0046"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc114",
+      "waveIds": [
+        "mt32-wave-0003"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc115",
+      "waveIds": [
+        "mt32-wave-0001"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc116",
+      "waveIds": [
+        "mt32-wave-0002"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc117",
+      "waveIds": [
+        "mt32-wave-0002"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc118",
+      "waveIds": [
+        "mt32-wave-0000",
+        "mt32-wave-0003"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc119",
+      "waveIds": [
+        "mt32-wave-0020"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc120",
+      "waveIds": [
+        "mt32-wave-0005",
+        "mt32-wave-0008"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc121",
+      "waveIds": [
+        "mt32-wave-0017"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc122",
+      "waveIds": [
+        "mt32-wave-0034"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc123",
+      "waveIds": [
+        "mt32-wave-0023",
+        "mt32-wave-0045",
+        "mt32-wave-0047"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc124",
+      "waveIds": [
+        "mt32-wave-0051"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc125",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.pc126",
+      "waveIds": [
+        "mt32-wave-0120",
+        "mt32-wave-0121",
+        "mt32-wave-0123",
+        "mt32-wave-0125"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc127",
+      "waveIds": [
+        "mt32-wave-0106"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.pc128",
+      "waveIds": [
+        "mt32-wave-0027",
+        "mt32-wave-0050",
+        "mt32-wave-0120"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r01",
+      "waveIds": [
+        "mt32-wave-0054"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r02",
+      "waveIds": [
+        "mt32-wave-0055"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r03",
+      "waveIds": [
+        "mt32-wave-0057"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r04",
+      "waveIds": [
+        "mt32-wave-0057"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r05",
+      "waveIds": [
+        "mt32-wave-0057"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r06",
+      "waveIds": [
+        "mt32-wave-0056"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r07",
+      "waveIds": [
+        "mt32-wave-0058"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r08",
+      "waveIds": [
+        "mt32-wave-0058",
+        "mt32-wave-0059"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r09",
+      "waveIds": [
+        "mt32-wave-0060",
+        "mt32-wave-0061"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r10",
+      "waveIds": [
+        "mt32-wave-0062"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r11",
+      "waveIds": [
+        "mt32-wave-0063"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r12",
+      "waveIds": [
+        "mt32-wave-0064"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r13",
+      "waveIds": [
+        "mt32-wave-0068"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r14",
+      "waveIds": [
+        "mt32-wave-0065"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r15",
+      "waveIds": [
+        "mt32-wave-0066"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r16",
+      "waveIds": [
+        "mt32-wave-0066"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r17",
+      "waveIds": [
+        "mt32-wave-0072"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r18",
+      "waveIds": [
+        "mt32-wave-0072"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r19",
+      "waveIds": [
+        "mt32-wave-0067"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r20",
+      "waveIds": [
+        "mt32-wave-0067"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r21",
+      "waveIds": [
+        "mt32-wave-0070"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r22",
+      "waveIds": [
+        "mt32-wave-0070"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r23",
+      "waveIds": [
+        "mt32-wave-0069"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r24",
+      "waveIds": [
+        "mt32-wave-0071"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r25",
+      "waveIds": [
+        "mt32-wave-0073"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r26",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r27",
+      "waveIds": []
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r28",
+      "waveIds": [
+        "mt32-wave-0073"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r29",
+      "waveIds": [
+        "mt32-wave-0082",
+        "mt32-wave-0083"
+      ]
+    },
+    {
+      "id": "roland.mt32.old-v107.rhythm.r30",
+      "waveIds": [
+        "mt32-wave-0058",
+        "mt32-wave-0059"
+      ]
+    }
+  ],
+  "mt32Waves": [
+    {
+      "id": "mt32-wave-0000",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0001",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0002",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0003",
+      "frames": 16384,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0004",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0005",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    },
+    {
+      "id": "mt32-wave-0006",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0007",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    },
+    {
+      "id": "mt32-wave-0008",
+      "frames": 16384,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0009",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0010",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0011",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0012",
+      "frames": 8192,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0013",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0014",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0015",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0016",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0017",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0018",
+      "frames": 8192,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0019",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0020",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0021",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0022",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0023",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0024",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0025",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0026",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0027",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0028",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0029",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0030",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0031",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0032",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0033",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0034",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0035",
+      "frames": 8192,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0036",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0037",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0038",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0039",
+      "frames": 8192,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0040",
+      "frames": 8192,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0041",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0042",
+      "frames": 8192,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0043",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0044",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0045",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0046",
+      "frames": 16384,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0047",
+      "frames": 8192,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0048",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0049",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0050",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0051",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0052",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0053",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0054",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0055",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0056",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0057",
+      "frames": 16384,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0058",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0059",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    },
+    {
+      "id": "mt32-wave-0060",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0061",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    },
+    {
+      "id": "mt32-wave-0062",
+      "frames": 16384,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0063",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0064",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0065",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0066",
+      "frames": 8192,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0067",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0068",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0069",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0070",
+      "frames": 4096,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0071",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0072",
+      "frames": 8192,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0073",
+      "frames": 2048,
+      "loop": null
+    },
+    {
+      "id": "mt32-wave-0074",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0075",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0076",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0077",
+      "frames": 16384,
+      "loop": {
+        "start": 0,
+        "end": 16384
+      }
+    },
+    {
+      "id": "mt32-wave-0078",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0079",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0080",
+      "frames": 16384,
+      "loop": {
+        "start": 0,
+        "end": 16384
+      }
+    },
+    {
+      "id": "mt32-wave-0081",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    },
+    {
+      "id": "mt32-wave-0082",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0083",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0084",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0085",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    },
+    {
+      "id": "mt32-wave-0086",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0087",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0088",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0089",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0090",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0091",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    },
+    {
+      "id": "mt32-wave-0092",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0093",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0094",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0095",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0096",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0097",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0098",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0099",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0100",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0101",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0102",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0103",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0104",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0105",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0106",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0107",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    },
+    {
+      "id": "mt32-wave-0108",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0109",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0110",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    },
+    {
+      "id": "mt32-wave-0111",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    },
+    {
+      "id": "mt32-wave-0112",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0113",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    },
+    {
+      "id": "mt32-wave-0114",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0115",
+      "frames": 4096,
+      "loop": {
+        "start": 0,
+        "end": 4096
+      }
+    },
+    {
+      "id": "mt32-wave-0116",
+      "frames": 16384,
+      "loop": {
+        "start": 0,
+        "end": 16384
+      }
+    },
+    {
+      "id": "mt32-wave-0117",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    },
+    {
+      "id": "mt32-wave-0118",
+      "frames": 2048,
+      "loop": {
+        "start": 0,
+        "end": 2048
+      }
+    },
+    {
+      "id": "mt32-wave-0119",
+      "frames": 32768,
+      "loop": {
+        "start": 0,
+        "end": 32768
+      }
+    },
+    {
+      "id": "mt32-wave-0120",
+      "frames": 32768,
+      "loop": {
+        "start": 0,
+        "end": 32768
+      }
+    },
+    {
+      "id": "mt32-wave-0121",
+      "frames": 32768,
+      "loop": {
+        "start": 0,
+        "end": 32768
+      }
+    },
+    {
+      "id": "mt32-wave-0122",
+      "frames": 32768,
+      "loop": {
+        "start": 0,
+        "end": 32768
+      }
+    },
+    {
+      "id": "mt32-wave-0123",
+      "frames": 32768,
+      "loop": {
+        "start": 0,
+        "end": 32768
+      }
+    },
+    {
+      "id": "mt32-wave-0124",
+      "frames": 32768,
+      "loop": {
+        "start": 0,
+        "end": 32768
+      }
+    },
+    {
+      "id": "mt32-wave-0125",
+      "frames": 16384,
+      "loop": {
+        "start": 0,
+        "end": 16384
+      }
+    },
+    {
+      "id": "mt32-wave-0126",
+      "frames": 16384,
+      "loop": {
+        "start": 0,
+        "end": 16384
+      }
+    },
+    {
+      "id": "mt32-wave-0127",
+      "frames": 8192,
+      "loop": {
+        "start": 0,
+        "end": 8192
+      }
+    }
+  ]
+}

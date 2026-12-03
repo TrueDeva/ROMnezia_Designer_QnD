@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "backend_version": "mu10exp-qnd-piano-oboe-v0.3.13",
+  "origin": "Reviewed read-only MU-10 source inputs; exact bytes used by this checkpoint",
+  "source_lock": "../../config/mu10-oboe-backend-lock-v6.json",
+  "inputs": [
+    {
+      "path": "engine/backends/mu10/include/mu10_word_conversion.h",
+      "bytes": 1157,
+      "sha256": "76845596b5557a5f5024789b893ddb9c07e1456912bc2c07adce61d30ff1b6e8"
+    },
+    {
+      "path": "engine/backends/mu10/src/word_conversion.c",
+      "bytes": 1528,
+      "sha256": "69649cd9c386e0b0fafbb1ddeb8e8d12517e90882dab674d7f10b47763f71efe"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/CMakeLists.txt",
+      "bytes": 3408,
+      "sha256": "86b2ddaf9f25a9bc4aebdf13372b7e94a8f286aff2bec95d0fe8759951fe0b50"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/README.md",
+      "bytes": 22369,
+      "sha256": "c04f76c6d150f2b029ba86b63c2b6cb1dbb4520e1b755d11271ba3b5eef73536"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/include/mu10_experimental_backend.h",
+      "bytes": 2231,
+      "sha256": "3d633591ff054ffa1528eb8ef1e778b0adfb603c7b7706adf576a72afd96a8ae"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/include/mu10_experimental_dpcm.h",
+      "bytes": 1694,
+      "sha256": "bdc1cba2aa2a424bd28e6922ac2f0439e12ce51870b41992ff0cfb54d5943204"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/include/mu10_experimental_envelope.h",
+      "bytes": 2414,
+      "sha256": "ed4d68410c494e6261e1d93e5a5c5a02fb65c3628df28fa61733606368065b72"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/include/mu10_experimental_filter.h",
+      "bytes": 1615,
+      "sha256": "56673cf785cdfe251972d68efd121969e1b0fe1068c0952ecdfafdc5f1617e3a"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/include/mu10_experimental_pan.h",
+      "bytes": 714,
+      "sha256": "d9ec2f222401f16822745f1042f14ea9c162e8704aef3614ec5c7ba0fb10afe2"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/include/mu10_experimental_pitch.h",
+      "bytes": 382,
+      "sha256": "e211d2211535f93f295b15a07b009591f697f1e6a2d6c478090fe07ed31d04f9"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/src/mu10_experimental_backend.cpp",
+      "bytes": 59470,
+      "sha256": "3c15772889457c46cf4dcb6287d481ba276b1394745bbb96321561b44f3f6164"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/src/mu10_experimental_dpcm.c",
+      "bytes": 5342,
+      "sha256": "87b1033f92a4bd9760241b32bdeb3f35ee7a87108ca54cf2984dd1a914d64766"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/src/mu10_experimental_envelope.c",
+      "bytes": 7559,
+      "sha256": "20a9a6aefce5ab51a10cf3e565d19f44c28d214e3ecdf0ab1f5f176e29cba008"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/src/mu10_experimental_filter.c",
+      "bytes": 5489,
+      "sha256": "8d8553b3d18117fdf46705ffe15f728e07c3baea69222caf6fd3980e8b809a82"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/src/mu10_experimental_pan.c",
+      "bytes": 856,
+      "sha256": "3f7c4c95b326bbeaa47746e6da0945111c09307b2caf3ab7387b47a7f436c2f4"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/src/mu10_experimental_pitch.c",
+      "bytes": 539,
+      "sha256": "8317f2c1d66c868c1651ed7049e54eb42b9e9c8d78c5ab3ad50543c1a62c93d8"
+    },
+    {
+      "path": "engine/adel/include/gehenna/adel/native_rom.h",
+      "bytes": 3353,
+      "sha256": "c5d8a897e94c79adeff1d5e9e1d6d5e6765535e3a500eb7bf2c9d86e190ff2b9"
+    },
+    {
+      "path": "engine/adel/include/gehenna/adel/yamaha_mu10_transform.h",
+      "bytes": 843,
+      "sha256": "74ec2ffe06e798b053bdab2e3b8b91d7b1dc097196946c8bdd506f3d8c85cff0"
+    },
+    {
+      "path": "engine/adel/src/rom/native_rom.cpp",
+      "bytes": 11651,
+      "sha256": "e7c7c3f73e7a287c8a00d8bf4d36ecbf3650bcc0deff11b6a79c8e8709f37df5"
+    },
+    {
+      "path": "engine/adel/src/rom/yamaha_mu10_transform.c",
+      "bytes": 1742,
+      "sha256": "892e27d5e623b7a6585c6a009f9be7040672332d2672d24ccc07c5536662c0ad"
+    },
+    {
+      "path": "engine/backends/mu10/experimental/data/oboe-settled-pitch-register-map-v1.json",
+      "bytes": 20738,
+      "sha256": "6c8921a9d893f2911b9e3dc53e8a241910c24016f3118fdf6e8483f4cda208e9"
+    }
+  ],
+  "scope": "Bounded experimental MAME software-reference Oboe; no owner media, emulator runtime, native ASIC or hardware parity"
+}

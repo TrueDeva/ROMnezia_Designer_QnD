@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "source_plate_sha256": "31be7288a91683eece29a0ff09b3750ef7e6dd4a98513db46f7e4203b69ec8a1",
+  "bare_glass_sha256": "dd2f5b07bde0881ac632e6754ecff81e45f66ab8445c6c9c982d0390a49f27c9",
+  "source_drag_sha256": "c9d9dd584fc0b46d2dcf07c6cc6d9699c55a9683f1aec18faf912ee6ab6cb4f4",
+  "recipe_sha256": "1ce1378bcee98b2fdf5026db4b8183ed1a911e6ce26761001beb087f08980261",
+  "source_row_pitch_px": 21.291272683229163,
+  "source_y_span_px": 2021,
+  "existing_row_extension_px": 766,
+  "amp_footer_extension_px": 122,
+  "footer_splice_y_px": 2694,
+  "duplicated_source_y_px": 2572,
+  "volume_badge_x_shift_px": -11,
+  "amp_caption_rect_px": [
+    81,
+    2747,
+    132,
+    2770
+  ],
+  "amp_control_y_shift_px": 122,
+  "drag_overlay_plate_rect_top_origin": [
+    0.377022654,
+    0.675247525,
+    0.656957929,
+    0.741089109
+  ],
+  "assets": {
+    "study76_amp.png": {
+      "size": [
+        618,
+        2909
+      ],
+      "sha256": "c9ed6d7b749d46fd3cc4811d9ee0271ce979601c7e8798271733d1b2e0f5590f"
+    },
+    "study76_amp_volume_drag.png": {
+      "size": [
+        172,
+        133
+      ],
+      "sha256": "3cce4f208824181c3be5188063252d81675b864cd6cf29b889cfa8c27a3d91d1"
+    }
+  }
+}

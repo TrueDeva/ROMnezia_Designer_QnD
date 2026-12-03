@@ -1,0 +1,20 @@
+{
+  "upgradeCode": "{A132B004-457D-479C-B891-425C88C75CDE}",
+  "packages": [
+    {
+      "productCode": "{1684A195-EE10-4A0E-92DB-E75F1A872D4A}",
+      "version": "0.4.68",
+      "sha256": "f99e61bbeb6881e056a320cb896f40abd81a4d7371ca5b4ad53658c6222d8563"
+    },
+    {
+      "productCode": "{41826DF5-B0B4-4042-B3CE-AE8629C29978}",
+      "version": "0.4.69",
+      "sha256": "6ed5cbccbd88292fed70003218a91093f9964ac3157527ba3e73c70dd5e14432"
+    },
+    {
+      "productCode": "{C2BF8DCC-321F-4FEF-AA98-60AD6B71EF64}",
+      "version": "0.4.69",
+      "sha256": "5275c70b88688b6f040c9bc74c97e89900939d5d59825b684c66d6911b5b741e"
+    }
+  ]
+}

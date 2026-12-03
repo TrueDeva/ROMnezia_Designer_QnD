@@ -1,0 +1,16 @@
+ROMnezia QnD {{PRODUCT_VERSION}} - Missing sound files
+
+Hey! Some instruments still need their original sound files.
+
+Use the SHA-256 hashes below to identify the exact versions QnD needs.
+In Windows Setup, use Choose original files folder to select the folder
+with your originals. Click Scan again after adding files to that folder.
+Other setups scan the folder beside the installer.
+
+{{MISSING_FILE_ENTRIES}}
+
+ROMnezia QnD is community-supported. The original DLLs, ROM images and
+banks are not included. Finding them is your part of the treasure hunt;
+the maintainer cannot supply or track them down for you.
+
+It's worth it. Good luck!

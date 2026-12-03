@@ -1,0 +1,44 @@
+<Project Sdk="WixToolset.Sdk/6.0.2">
+  <PropertyGroup>
+    <OutputType>Package</OutputType>
+    <OutputName>ROMnezia-QnD-$(ProductVersion)-win64-local</OutputName>
+    <InstallerPlatform>x64</InstallerPlatform>
+    <Cultures>en-US</Cultures>
+    <SuppressPdbOutput>true</SuppressPdbOutput>
+    <_QndRuntimePolicyPath>$(MSBuildThisFileDirectory)../../config/windows-vc-runtime.json</_QndRuntimePolicyPath>
+    <_QndRuntimePolicy>$([System.IO.File]::ReadAllText('$(_QndRuntimePolicyPath)'))</_QndRuntimePolicy>
+    <_QndRuntimeFloor>$([System.Text.RegularExpressions.Regex]::Match('$(_QndRuntimePolicy)', '&quot;msi_signature_floor&quot;\s*:\s*&quot;([0-9]+\.[0-9]+\.[0-9]+\.[0-9]+)&quot;').Groups[1].Value)</_QndRuntimeFloor>
+    <DefineConstants>ProductVersion=$(ProductVersion);QndRuntimeFloor=$(_QndRuntimeFloor)</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="$(_QndRuntimePolicyPath)" />
+    <Content Include="$(SetupProjector)" Condition="'$(SetupProjector)' != ''" />
+    <BindPath Include="$(StagedPayload)">
+      <BindName>Payload</BindName>
+    </BindPath>
+    <BindPath Include="$(MSBuildThisFileDirectory)../../docs/licenses">
+      <BindName>Notices</BindName>
+    </BindPath>
+    <BindVariable Include="WixUILicenseRtf=$(MSBuildThisFileDirectory)LocalStageNotice.rtf" />
+    <PackageReference Include="WixToolset.UI.wixext" Version="6.0.2" />
+  </ItemGroup>
+  <Target Name="PrepareQndSetupProjectorBinding" BeforeTargets="CoreCompile">
+    <PropertyGroup>
+      <_QndSetupProjectorSha256>none</_QndSetupProjectorSha256>
+      <_QndSetupProjectorBinding>$(IntermediateOutputPath)qnd-setup-projector-binding.txt</_QndSetupProjectorBinding>
+    </PropertyGroup>
+    <GetFileHash Files="$(SetupProjector)" Algorithm="SHA256" HashEncoding="hex"
+                 Condition="'$(SetupProjector)' != ''">
+      <Output TaskParameter="Hash" PropertyName="_QndSetupProjectorSha256" />
+    </GetFileHash>
+    <PropertyGroup>
+      <DefineConstants>$(DefineConstants);QndSetupProjectorSha256=$(_QndSetupProjectorSha256)</DefineConstants>
+    </PropertyGroup>
+    <!-- Track the binding even when an incremental build removes the helper argument. -->
+    <WriteLinesToFile File="$(_QndSetupProjectorBinding)" Lines="$(_QndSetupProjectorSha256)"
+                      Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <ItemGroup>
+      <Content Include="$(_QndSetupProjectorBinding)" />
+    </ItemGroup>
+  </Target>
+</Project>

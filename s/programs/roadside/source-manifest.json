@@ -1,0 +1,76 @@
+{
+  "schema": 2,
+  "bank": "Roadside Bureau",
+  "programs": [
+    {
+      "file": "roadside-bureau-01.qndprogram",
+      "source_sha256": "6a40ad76485d275c4b832a8714e6788b9d8a79726b613e14a759ebd9452c5cac",
+      "snapshot_sha256": "4b3f828a9dfc68cc2e266c25311672afffde37bc0980c24733e6213c8b12e71e",
+      "intake_snapshot_sha256": "0d8bcc6684b0a9d52f63ce17ae2ca8cf4c174884665cd38a8bc989c984b0d332"
+    },
+    {
+      "file": "roadside-bureau-02.qndprogram",
+      "source_sha256": "345896cb228216d35fdc962037d0eadef89b30ecfb82946c1e0d9ef70a9503e0",
+      "snapshot_sha256": "2241130c717da436245ff4bdbe46757aa827e3b81051c0b65a2035dabad06e43",
+      "intake_snapshot_sha256": "21033db124fcdb0df57cf7639a4797b73c4a306bf8c08b127515f456ba1855dc"
+    },
+    {
+      "file": "roadside-bureau-03.qndprogram",
+      "source_sha256": "16f86f5a974fd20ba6e0018ae895bd9386526475a97d97b4753732942d470cc8",
+      "snapshot_sha256": "0bcf1cfd6b1ca4159352ea8aef61ef8706b2e8ebe2316fd4dc0abb1c7911022f",
+      "intake_snapshot_sha256": "05fb0e8f2a72be93e88b78502c74ea8f51bda59432cfb5b4f80ad1d24995bd6d"
+    },
+    {
+      "file": "roadside-bureau-04.qndprogram",
+      "source_sha256": "dffaa4f99181073bfe446e73f148bd601e8c638f1ae4d27c6078afac98da16fd",
+      "snapshot_sha256": "58f3745d07d40c6d8165087b304c2bd085227acf2c9f754687c17c03374df9be",
+      "intake_snapshot_sha256": "61fa345ee0fde73cb14fb69b54e07f88648c45958ef7e19261e8edbbc1e72bda"
+    },
+    {
+      "file": "roadside-bureau-05.qndprogram",
+      "source_sha256": "75c8c653add6273fcf492a1bd2182b544fe9b671eab76874448e9880f4802041",
+      "snapshot_sha256": "38359e359e61619cfa1ec706dee45b92f22ef3f8f7a4d697c85a7c0177a7bcfd",
+      "intake_snapshot_sha256": "659cae2480cc2aa7ce94ea9e1222a49374c728f57007344ee39eb471a9a44412"
+    },
+    {
+      "file": "roadside-bureau-06.qndprogram",
+      "source_sha256": "cf1d44a4798395dcbf83e649f08e788a62808d50f480bdfb207f40f5ba14a3c3",
+      "snapshot_sha256": "eefafe680f261bbec90b161b9fde691481c35a19b6f265f6ae4e6418bc07ce64",
+      "intake_snapshot_sha256": "fd1443ecb1e983180dd430aec8cc9689498f39dc5edee971522a8693a622844a"
+    },
+    {
+      "file": "roadside-bureau-07.qndprogram",
+      "source_sha256": "cb13a66f624de9f02792ec93725f4c2f1a508d0e25d77fd3eccccaeee976c4a9",
+      "snapshot_sha256": "d67a0a755d78f00ed75e4396ca2e89e2bd04cd7e5e8c079e8ab1fca17aa139f3",
+      "intake_snapshot_sha256": "97e643ac46ffebe27c87188ad55a4cb041a51079715bfeea2099e048f8ce5e7f"
+    },
+    {
+      "file": "roadside-bureau-08.qndprogram",
+      "source_sha256": "6928a6bcc660288d6256a509e248b47daa381b1a1dce60f5e3a1293005766430",
+      "snapshot_sha256": "5f623e0d31f2698723e62e3b654b8a79f80f586a7debe66e48b6c40181a59137",
+      "intake_snapshot_sha256": "9c76595b341784d923801731c25b3c8aee943584b353bab2f3374490243675eb"
+    },
+    {
+      "file": "roadside-bureau-09.qndprogram",
+      "source_sha256": "968558b50d6ea60edb992387140fd0d44940f62c5a61f53622aca08e5a76dc15",
+      "snapshot_sha256": "f07e393904ba4bd707d42c24fb0b15be2444b8f33bc5b226b1640cb4b983b854",
+      "intake_snapshot_sha256": "bf8c4069447ebf3e738f5a6938c98ec50185b3f73565c4474aacc0231f926f01"
+    },
+    {
+      "file": "roadside-bureau-10.qndprogram",
+      "source_sha256": "59c858f9fc702683855dfc3f2db519483bbc10addbd8ee2ccfbf9ae39f724dcf",
+      "snapshot_sha256": "fe4cd189cd296b8a164e370e400505d6874d135ac85a05870a0d4963eb70174d",
+      "intake_snapshot_sha256": "cbb96ca3259eb592deeafddae6035a736fb3458ed96b8a2f997a64df88faf961"
+    }
+  ],
+  "master_reverb": {
+    "slot": 1,
+    "type": 9,
+    "preset": "Canvas Hall 2",
+    "return": 0.08,
+    "basis": "All 92 MIDI resources matched the bank's references byte-for-byte. No CC91 or reverb SysEx is present. Hall 2 follows the period Sound Canvas default. Return is a QnD mixing choice.",
+    "game_resource_sha256": "6259d09d4ad5bf1efdb70506ccfcabca52ba79c268a08fde06900ab523a9eb38",
+    "reference_manifest_sha256": "fa60680a1744c3a230411028b00efd43de4334744403803e00563478e133f673",
+    "sound_canvas_reference": "https://cdn.roland.com/assets/media/pdf/SC-55_OM.pdf"
+  }
+}

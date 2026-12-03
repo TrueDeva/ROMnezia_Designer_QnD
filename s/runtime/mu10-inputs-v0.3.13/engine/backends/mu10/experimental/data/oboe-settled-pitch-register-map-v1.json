@@ -1,0 +1,781 @@
+{
+  "captureReceipt": {
+    "sha256": "5d8586c7f7a103b7fb443ee684a96deb35d61439525b02f1a5ea99e7ba284d35"
+  },
+  "combinedTraceSha256": "72d1e7d36f90a428337aed862b9762131fc476f2f9ba858b2217cad092da3ddf",
+  "entries": [
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xB71C",
+      "midiKey": 12,
+      "settledMameStepQ15": "0x3CB",
+      "settledPitchWord": "0xB797",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xB789",
+      "midiKey": 13,
+      "settledMameStepQ15": "0x405",
+      "settledPitchWord": "0xC405",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xB7FB",
+      "midiKey": 14,
+      "settledMameStepQ15": "0x443",
+      "settledPitchWord": "0xC443",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xC43A",
+      "midiKey": 15,
+      "settledMameStepQ15": "0x483",
+      "settledPitchWord": "0xC483",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xC47B",
+      "midiKey": 16,
+      "settledMameStepQ15": "0x4C8",
+      "settledPitchWord": "0xC4C8",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xC4BF",
+      "midiKey": 17,
+      "settledMameStepQ15": "0x511",
+      "settledPitchWord": "0xC511",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xC507",
+      "midiKey": 18,
+      "settledMameStepQ15": "0x55E",
+      "settledPitchWord": "0xC55E",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xC554",
+      "midiKey": 19,
+      "settledMameStepQ15": "0x5B0",
+      "settledPitchWord": "0xC5B0",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xC5A5",
+      "midiKey": 20,
+      "settledMameStepQ15": "0x606",
+      "settledPitchWord": "0xC606",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xC5FB",
+      "midiKey": 21,
+      "settledMameStepQ15": "0x662",
+      "settledPitchWord": "0xC662",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xC656",
+      "midiKey": 22,
+      "settledMameStepQ15": "0x6C3",
+      "settledPitchWord": "0xC6C3",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xC6B6",
+      "midiKey": 23,
+      "settledMameStepQ15": "0x72A",
+      "settledPitchWord": "0xC72A",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xC71C",
+      "midiKey": 24,
+      "settledMameStepQ15": "0x797",
+      "settledPitchWord": "0xC797",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xC789",
+      "midiKey": 25,
+      "settledMameStepQ15": "0x80A",
+      "settledPitchWord": "0xD405",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xC7FB",
+      "midiKey": 26,
+      "settledMameStepQ15": "0x886",
+      "settledPitchWord": "0xD443",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xD43A",
+      "midiKey": 27,
+      "settledMameStepQ15": "0x906",
+      "settledPitchWord": "0xD483",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xD47B",
+      "midiKey": 28,
+      "settledMameStepQ15": "0x990",
+      "settledPitchWord": "0xD4C8",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xD4BF",
+      "midiKey": 29,
+      "settledMameStepQ15": "0xA22",
+      "settledPitchWord": "0xD511",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xD507",
+      "midiKey": 30,
+      "settledMameStepQ15": "0xABC",
+      "settledPitchWord": "0xD55E",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xD554",
+      "midiKey": 31,
+      "settledMameStepQ15": "0xB60",
+      "settledPitchWord": "0xD5B0",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xD5A5",
+      "midiKey": 32,
+      "settledMameStepQ15": "0xC0C",
+      "settledPitchWord": "0xD606",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xD5FB",
+      "midiKey": 33,
+      "settledMameStepQ15": "0xCC4",
+      "settledPitchWord": "0xD662",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xD656",
+      "midiKey": 34,
+      "settledMameStepQ15": "0xD86",
+      "settledPitchWord": "0xD6C3",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xD6B6",
+      "midiKey": 35,
+      "settledMameStepQ15": "0xE54",
+      "settledPitchWord": "0xD72A",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xD71C",
+      "midiKey": 36,
+      "settledMameStepQ15": "0xF2E",
+      "settledPitchWord": "0xD797",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xD789",
+      "midiKey": 37,
+      "settledMameStepQ15": "0x1014",
+      "settledPitchWord": "0xE405",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xD7FB",
+      "midiKey": 38,
+      "settledMameStepQ15": "0x110C",
+      "settledPitchWord": "0xE443",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xE43A",
+      "midiKey": 39,
+      "settledMameStepQ15": "0x120C",
+      "settledPitchWord": "0xE483",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xE47B",
+      "midiKey": 40,
+      "settledMameStepQ15": "0x1320",
+      "settledPitchWord": "0xE4C8",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xE4BF",
+      "midiKey": 41,
+      "settledMameStepQ15": "0x1444",
+      "settledPitchWord": "0xE511",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xE507",
+      "midiKey": 42,
+      "settledMameStepQ15": "0x1578",
+      "settledPitchWord": "0xE55E",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xE554",
+      "midiKey": 43,
+      "settledMameStepQ15": "0x16C0",
+      "settledPitchWord": "0xE5B0",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xE5A5",
+      "midiKey": 44,
+      "settledMameStepQ15": "0x1818",
+      "settledPitchWord": "0xE606",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xE5FB",
+      "midiKey": 45,
+      "settledMameStepQ15": "0x1988",
+      "settledPitchWord": "0xE662",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xE656",
+      "midiKey": 46,
+      "settledMameStepQ15": "0x1B0C",
+      "settledPitchWord": "0xE6C3",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xE6B6",
+      "midiKey": 47,
+      "settledMameStepQ15": "0x1CA8",
+      "settledPitchWord": "0xE72A",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xE71C",
+      "midiKey": 48,
+      "settledMameStepQ15": "0x1E5C",
+      "settledPitchWord": "0xE797",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xE789",
+      "midiKey": 49,
+      "settledMameStepQ15": "0x2028",
+      "settledPitchWord": "0xF405",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xE7FB",
+      "midiKey": 50,
+      "settledMameStepQ15": "0x2218",
+      "settledPitchWord": "0xF443",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF43A",
+      "midiKey": 51,
+      "settledMameStepQ15": "0x2418",
+      "settledPitchWord": "0xF483",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF47B",
+      "midiKey": 52,
+      "settledMameStepQ15": "0x2640",
+      "settledPitchWord": "0xF4C8",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF4BF",
+      "midiKey": 53,
+      "settledMameStepQ15": "0x2888",
+      "settledPitchWord": "0xF511",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF507",
+      "midiKey": 54,
+      "settledMameStepQ15": "0x2AF0",
+      "settledPitchWord": "0xF55E",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF554",
+      "midiKey": 55,
+      "settledMameStepQ15": "0x2D80",
+      "settledPitchWord": "0xF5B0",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF5A5",
+      "midiKey": 56,
+      "settledMameStepQ15": "0x3030",
+      "settledPitchWord": "0xF606",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF5FB",
+      "midiKey": 57,
+      "settledMameStepQ15": "0x3310",
+      "settledPitchWord": "0xF662",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF656",
+      "midiKey": 58,
+      "settledMameStepQ15": "0x3618",
+      "settledPitchWord": "0xF6C3",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF6B6",
+      "midiKey": 59,
+      "settledMameStepQ15": "0x3950",
+      "settledPitchWord": "0xF72A",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF71C",
+      "midiKey": 60,
+      "settledMameStepQ15": "0x3CB8",
+      "settledPitchWord": "0xF797",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF789",
+      "midiKey": 61,
+      "settledMameStepQ15": "0x4050",
+      "settledPitchWord": "0x0405",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF598",
+      "midiKey": 62,
+      "settledMameStepQ15": "0x2FC0",
+      "settledPitchWord": "0xF5F8",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF5ED",
+      "midiKey": 63,
+      "settledMameStepQ15": "0x3298",
+      "settledPitchWord": "0xF653",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF647",
+      "midiKey": 64,
+      "settledMameStepQ15": "0x3598",
+      "settledPitchWord": "0xF6B3",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF6A6",
+      "midiKey": 65,
+      "settledMameStepQ15": "0x38C8",
+      "settledPitchWord": "0xF719",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF70C",
+      "midiKey": 66,
+      "settledMameStepQ15": "0x3C28",
+      "settledPitchWord": "0xF785",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF777",
+      "midiKey": 67,
+      "settledMameStepQ15": "0x3FC0",
+      "settledPitchWord": "0xF7F8",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF7E8",
+      "midiKey": 68,
+      "settledMameStepQ15": "0x4390",
+      "settledPitchWord": "0x0439",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x0430",
+      "midiKey": 69,
+      "settledMameStepQ15": "0x4790",
+      "settledPitchWord": "0x0479",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF656",
+      "midiKey": 70,
+      "settledMameStepQ15": "0x3618",
+      "settledPitchWord": "0xF6C3",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF6B6",
+      "midiKey": 71,
+      "settledMameStepQ15": "0x3950",
+      "settledPitchWord": "0xF72A",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF71C",
+      "midiKey": 72,
+      "settledMameStepQ15": "0x3CB8",
+      "settledPitchWord": "0xF797",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF789",
+      "midiKey": 73,
+      "settledMameStepQ15": "0x4050",
+      "settledPitchWord": "0x0405",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF7FB",
+      "midiKey": 74,
+      "settledMameStepQ15": "0x4430",
+      "settledPitchWord": "0x0443",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x043A",
+      "midiKey": 75,
+      "settledMameStepQ15": "0x4830",
+      "settledPitchWord": "0x0483",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF647",
+      "midiKey": 76,
+      "settledMameStepQ15": "0x3598",
+      "settledPitchWord": "0xF6B3",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF6A6",
+      "midiKey": 77,
+      "settledMameStepQ15": "0x38C8",
+      "settledPitchWord": "0xF719",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF70C",
+      "midiKey": 78,
+      "settledMameStepQ15": "0x3C28",
+      "settledPitchWord": "0xF785",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF777",
+      "midiKey": 79,
+      "settledMameStepQ15": "0x3FC0",
+      "settledPitchWord": "0xF7F8",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0xF7E8",
+      "midiKey": 80,
+      "settledMameStepQ15": "0x4390",
+      "settledPitchWord": "0x0439",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x0430",
+      "midiKey": 81,
+      "settledMameStepQ15": "0x4790",
+      "settledPitchWord": "0x0479",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x0470",
+      "midiKey": 82,
+      "settledMameStepQ15": "0x4BD0",
+      "settledPitchWord": "0x04BD",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x04B4",
+      "midiKey": 83,
+      "settledMameStepQ15": "0x5050",
+      "settledPitchWord": "0x0505",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x04FB",
+      "midiKey": 84,
+      "settledMameStepQ15": "0x5510",
+      "settledPitchWord": "0x0551",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x0547",
+      "midiKey": 85,
+      "settledMameStepQ15": "0x5A20",
+      "settledPitchWord": "0x05A2",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x0598",
+      "midiKey": 86,
+      "settledMameStepQ15": "0x5F80",
+      "settledPitchWord": "0x05F8",
+      "writeCount": 116
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x2483",
+      "midiKey": 87,
+      "settledMameStepQ15": "0x120C0",
+      "settledPitchWord": "0x2483",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x24C8",
+      "midiKey": 88,
+      "settledMameStepQ15": "0x13200",
+      "settledPitchWord": "0x24C8",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x2511",
+      "midiKey": 89,
+      "settledMameStepQ15": "0x14440",
+      "settledPitchWord": "0x2511",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x255E",
+      "midiKey": 90,
+      "settledMameStepQ15": "0x15780",
+      "settledPitchWord": "0x255E",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x25B0",
+      "midiKey": 91,
+      "settledMameStepQ15": "0x16C00",
+      "settledPitchWord": "0x25B0",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x2606",
+      "midiKey": 92,
+      "settledMameStepQ15": "0x18180",
+      "settledPitchWord": "0x2606",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x2662",
+      "midiKey": 93,
+      "settledMameStepQ15": "0x19880",
+      "settledPitchWord": "0x2662",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x26C3",
+      "midiKey": 94,
+      "settledMameStepQ15": "0x1B0C0",
+      "settledPitchWord": "0x26C3",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x272A",
+      "midiKey": 95,
+      "settledMameStepQ15": "0x1CA80",
+      "settledPitchWord": "0x272A",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x2797",
+      "midiKey": 96,
+      "settledMameStepQ15": "0x1E5C0",
+      "settledPitchWord": "0x2797",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x3405",
+      "midiKey": 97,
+      "settledMameStepQ15": "0x20280",
+      "settledPitchWord": "0x3405",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x26CF",
+      "midiKey": 98,
+      "settledMameStepQ15": "0x1B3C0",
+      "settledPitchWord": "0x26CF",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x2737",
+      "midiKey": 99,
+      "settledMameStepQ15": "0x1CDC0",
+      "settledPitchWord": "0x2737",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x27A5",
+      "midiKey": 100,
+      "settledMameStepQ15": "0x1E940",
+      "settledPitchWord": "0x27A5",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x340C",
+      "midiKey": 101,
+      "settledMameStepQ15": "0x20600",
+      "settledPitchWord": "0x340C",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x344A",
+      "midiKey": 102,
+      "settledMameStepQ15": "0x22500",
+      "settledPitchWord": "0x344A",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x348B",
+      "midiKey": 103,
+      "settledMameStepQ15": "0x24580",
+      "settledPitchWord": "0x348B",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x34D1",
+      "midiKey": 104,
+      "settledMameStepQ15": "0x26880",
+      "settledPitchWord": "0x34D1",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x351A",
+      "midiKey": 105,
+      "settledMameStepQ15": "0x28D00",
+      "settledPitchWord": "0x351A",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x3568",
+      "midiKey": 106,
+      "settledMameStepQ15": "0x2B400",
+      "settledPitchWord": "0x3568",
+      "writeCount": 111
+    },
+    {
+      "address": "0x00400680",
+      "initialPitchWord": "0x35BA",
+      "midiKey": 107,
+      "settledMameStepQ15": "0x2DD00",
+      "settledPitchWord": "0x35BA",
+      "writeCount": 111
+    }
+  ],
+  "evidenceClass": "MAME software-reference only",
+  "mameSha256": "e5aac9b3101da08fa752c1da1c97e4a0d3269463c1ce9557dfa25114d30d733b",
+  "romPackageSha256": "5e098297eef5be51d6a2ad829a37240b26b95b5a2795cff5df44a1d9d73fdaab",
+  "schema": "romnezia.mu10.oboe-settled-pitch-map.v1",
+  "scope": "Fresh-reset, one-note-per-process program-68 keys 12-107; final recurring SWP00 pitch-register word at PC 0x04D72A, captured with providers/audio/video disabled. Not native SWP00 or hardware evidence."
+}

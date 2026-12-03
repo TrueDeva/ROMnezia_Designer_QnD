@@ -1,0 +1,25 @@
+MooD-X PSX reverb — local QnD adaptation
+
+The independently authored Red Corridor MooD-X PsxReverb model is reused
+locally at the owner's request. Its original public-specification reference
+comments are retained. The source snapshot has no declared project license;
+including JUCE's AGPL text in MooD-X does not select a license for that project.
+This notice does not grant distribution rights to the whole MooD-X project.
+QnD's adaptation changes follow this application's AGPL-3.0-only terms.
+Public distribution of the upstream snapshot requires an explicit license
+decision and notice review. This checkpoint is local development only.
+
+The model uses the nine public PsyQ register programs and published PSX-SPX
+reverb formula. It is not imported PsyDoom or PlayStation1Vsts implementation
+code. No Sony SDK implementation, firmware, samples or game media is bundled.
+
+The wet network runs at 22.05 kHz. Its work area and arithmetic use floating
+point, with the existing MooD-X input averaging/output holding and saturation.
+The hardware wet FIR, exact integer rounding and alternating cycle timing are
+not modeled; PSX hardware bit-exact audio parity is not claimed.
+
+QnD keeps the original model sound and adds logical memory clears, a smooth
+return fader and crossfades between preallocated effect banks. Amount changes
+the wet return, not the native register programs. Muting retains the wet state.
+
+Source identity and numerical verification: docs/master-effects/psx-provenance.md

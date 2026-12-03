@@ -1,0 +1,73 @@
+{
+  "version": "1.0.1",
+  "runtimeLockSha256": "642e98106ac890eb18a123cc14756454f3a78e8c5bc6465c44ed1a9476d695f7",
+  "legacy": {
+    "{1684A195-EE10-4A0E-92DB-E75F1A872D4A}": {
+      "version": "0.4.68",
+      "sha256": "f99e61bbeb6881e056a320cb896f40abd81a4d7371ca5b4ad53658c6222d8563"
+    },
+    "{41826DF5-B0B4-4042-B3CE-AE8629C29978}": {
+      "version": "0.4.69",
+      "sha256": "6ed5cbccbd88292fed70003218a91093f9964ac3157527ba3e73c70dd5e14432"
+    },
+    "{C2BF8DCC-321F-4FEF-AA98-60AD6B71EF64}": {
+      "version": "0.4.69",
+      "sha256": "5275c70b88688b6f040c9bc74c97e89900939d5d59825b684c66d6911b5b741e"
+    }
+  },
+  "supportFiles": {
+    "notices/NSIS-Notice.txt": "1dc38a96edfd99add57bf77a17ca334c6b8125b2d0835a7ed824128346b007db",
+    "notices/dotnet-license.txt": "d7a68596ab69b06f51ca278a6545148e4269a9381c26d597c13df5d88e08cf5b",
+    "notices/dotnet-third-party.txt": "6d15e10a101c6bfff2ab4429ed061bf76c456fc4b23ad6b03e0d0f8377148a21",
+    "notices/fraunces-OFL.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+    "notices/windowsdesktop-license.txt": "a89886665765362eb77e0f8e26602c924520041d1711b2eedc136434fe4d01ab",
+    "support/config/canvas-factory-v1.json": "548dd6b469e8fcc27903b1effcbbdd46cfd0009d490b5e882f963d2c83f19cfe",
+    "support/config/canvas-full-factory-v2.json": "a4c15e1a2836269b3b4ba62418066be415560ef7363994c2bc8d552bbd1e5b3f",
+    "support/config/la-tones-factory-v1.json": "5047134e859b93329718538c141564ac16d45f295614e63124f54590dcc291f8",
+    "support/config/la-tones-full-v2.json": "1c376f13a01c1f2e444460bafd0491ab1f4978f2b56eeaab63a5bd2577dac074",
+    "support/config/owner-media-inputs-v1.json": "582d5b91dc5dbfe3f498527cd84e92b7a6f5004e66f995baddb4143c9629b1cb",
+    "support/config/version.json": "bf31e3c8faa6c11b3ed5ad2f39e2609521cc508415e502054536535e1137ab89",
+    "support/config/virtual-bank-factory-v1.json": "cded5ff03e9bd915d404bece02a3ec088acea3c4505e7dd05ba14bdcd13551f6",
+    "support/config/virtual-bank-full-v2.json": "28f00f47d8ff1ad22bc81911a12165a9fd24f09d58e15632acfadf0b055a06c9",
+    "support/config/windows-vc-runtime.json": "67d6830648a2202d6f98e0abb6deba3b951f7a36d250c70d1c74dad78736a9ad",
+    "support/docs/installer-missing-files.txt.in": "7910784b5b6a4fcb90fea9cd9cf65650c96579b37cf027a9c4e1924ddbf6d304",
+    "support/docs/licenses/EMUSC-COPYING": "498d32907f132c2cd7d3ae269f304aed87156293f63e724b83d9f62ed787d55a",
+    "support/docs/licenses/EMUSC-COPYING.LESSER": "b14c366c41cc9f62dc20ec1a0885f278cf9681076d98027012a910fca5e89639",
+    "support/docs/licenses/JUCE-LICENSE.md": "b0fe8b043b6db7e634f4d7ce21a1d847e1c475d29e550861f5b9d68c09d94888",
+    "support/docs/licenses/LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "support/docs/licenses/MUNT-COPYING.LESSER.txt": "d2efc89fbb7533572a472d34e07964951810a3a4f8d3159ecc2dcaa1452c5c26",
+    "support/docs/licenses/MUNT-COPYING.txt": "9f2e250993c6206fac643824e05e5a0d7d3e0895d9e09a5ce4b12bc2610afc11",
+    "support/docs/licenses/MooD-X-PSX.txt": "2ce97d168ee5f9a5674c3290cb64e9eca24713f8d687290452f3df84ee7ddc6c",
+    "support/docs/licenses/Munt-SHA1-Notice.txt": "9a2c2e36c4084f8ce0e7153185a6edf4a0a370aaf6ccf72f41ace1784e76fe00",
+    "support/docs/licenses/QnD-Authored-Effects-MIT.txt": "58478a9febf33920cfdb3b09564ff4e06f58bd7d6f6715c6e81935239988e3d7",
+    "support/docs/licenses/Setup-Projector-Notices.md": "86e8daade1dfef51f2fe95f84766b7aa85e2ba1f831dfa1db5646767f2edcbdb",
+    "support/docs/licenses/TabulaSonora-spec-BSD-3-Clause.txt": "5d095c3f7c38f08c6a587ae8a1e3ddda0d0202b85653a3b3ff2848c555eb50f1",
+    "support/docs/licenses/Third-Party-Library-Notices.txt": "cb63eeda21afafbe2e776c54ecc8f8c505d94e32f4f7ff69437c31b72d67b4c2",
+    "support/installer/SetupMedia.py": "cec31acfcb302c17ccdc17678652115d7b843b6cfd41c1ea9ef76271c4aa7334",
+    "support/installer/windows/ProgramPackage.py": "4adb9802ff1970276321844d59da247ab8d8013e550a4461fda337ebe6b1b109",
+    "support/installer/windows/Setup-QnD.py": "0a113fa19f97c6bd34f417b7ea5748068a72882df511aa213265bff82546db90",
+    "support/installer/windows/WindowsLibrary.py": "30f71a0018a2d173fc02c1244435bb2cb522d6b8398b3b60069ef2195faaa411",
+    "support/installer/windows/WindowsPayload.py": "f1241b2cf1ae3cd85b975851fc9e43e62463b68e03df16b56ffe7e82d562ea2f",
+    "support/installer/windows/WindowsRuntime.py": "6ba4d84d32a4425f06233b5534c686feb734f3a3a4bc5e73a512c21bf994e5d1",
+    "support/scripts/AudioWarhol.py": "010b3f0b23c6822f0d4ebce8169250a58785966196d3cee3d969c332ae041c12",
+    "support/scripts/AudioWarholPreparation.py": "aefc3daba43f36fdc33b49c2a60a81351058e6bd9dd9055bdd9616c769dae8b6",
+    "support/scripts/CanvasFullNoiseFit.py": "41d34da71b9d598a490ed1a83384d5007209bb4b26eafd51e263b45ca90c6f05",
+    "support/scripts/CanvasNoiseFit.py": "1ff729a1fe95306c7d2667037c5d05b80c5b2d238bb600cd8904e14ecf14fa9b",
+    "support/scripts/Check-OwnerMedia.py": "8be3b93d4ecd0bdfc63cce773b173c9ef751137904c8231d102757b5b697c31c",
+    "support/scripts/Gm98NoiseFit.py": "2a297ace7cc7de97ab1e1fc118da82f2a5007a4833f39c84c7485193e686a8b6",
+    "support/scripts/Plan-CanvasSetupLibrary.py": "ef81b95d9ff1e8a317c354313753c10e651aba268b5cc271a6fd6023ff07f735",
+    "support/scripts/Plan-CanvasWaveFits.py": "769aa06a44e12ee15948b5c818669a56a42bebd0a14bd24ced9f3c3284eeabf9",
+    "support/scripts/Prepare-CanvasFullGeneratedLibrary.py": "c60cf3e3492f6413bbb4acff67f13bd98c2485165425cd60583965f2872dfac6",
+    "support/scripts/Prepare-CanvasGeneratedLibrary.py": "c843e602723110465466f79b7f88f14b0258422a4a60a6af40427ab623fdbaae",
+    "support/scripts/Prepare-Gm98GeneratedLibrary.py": "cd08f692e138f0b38faa15b421bc2b3871f245cf9d723d97e87218241bcef609",
+    "support/scripts/Prepare-Mt32GeneratedLibrary.py": "24e29ce87da3762bd85a5962b9bfad014cf0d11df53a0b80435f712daf6ca94d",
+    "support/scripts/Prepare-Mu10GeneratedLibrary.py": "f8719ace6395e4eb2747a8d1630da65d0e0ffab1ef3514363fd72c675e99431f",
+    "support/scripts/Prepare-Sc55GeneratedLibrary.py": "90240786b546739135a6fc927325c7bf7e4896b2cdd7ec82597e4471d39639b6",
+    "support/scripts/Prepare-VirtualBankFullGeneratedLibrary.py": "5327a65f486e671c9f3b3774117d81412ea50873c14a8e70f051c18ea9aedd52",
+    "support/scripts/Prepare-VirtualBankGeneratedLibrary.py": "2addad60636e2b0438e84e480d73cfbe809f71c84a64026c2e609c7c658a2f2c",
+    "support/scripts/Project-Gm98GeneratedControls.py": "463e69be04ef8916a411daf07a570d5dbe7bfc243c01ee8e386324c9a2e7fea4",
+    "support/scripts/Project-VirtualBankDriverTables.py": "75d63d4824115ae823fcbc70ee82ba628ea48bef6eb254f109e8aff538de8fba",
+    "support/scripts/SetupSynthesisPreview.py": "81b3c8b2333b629f1980c346881ff19133fa321c625c3b5ea0392fd69c5c71fe",
+    "support/scripts/VirtualFullNoiseFit.py": "61f7398eaad830357f6bea21c65d7336f2fae04418be1e665be81072e1067fee"
+  }
+}

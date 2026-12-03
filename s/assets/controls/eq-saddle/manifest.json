@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-08",
+  "author": "Gergely Szalay / Gehenna Audio",
+  "license": "AGPL-3.0-only",
+  "renderer": "Blender 5.2.1 Cycles / 96 samples / AgX",
+  "source": "render.py",
+  "derived_from": "../soundcraft-saddle/render.py",
+  "changes": [
+    "Broader grouped-contact top (x1.08)",
+    "Shorter travel-axis body (y0.86)",
+    "More legible integral ribs",
+    "Independent deep-red dielectric Output render"
+  ],
+  "sprites": {
+    "eq_saddle_black.png": {
+      "sha256": "28af40f9e7aa536acd4badd94c6928fc9d47b83a8fa06dfde058c5f727bf8f51",
+      "dimensions": [
+        320,
+        400
+      ]
+    },
+    "eq_saddle_red.png": {
+      "sha256": "60112ed8251ff3d698617f87ff87fc0779d469c6184ffd485f0de993ff2929e8",
+      "dimensions": [
+        320,
+        400
+      ]
+    }
+  },
+  "source_sha256": "1e5d745779bc1bea3e510ca1a578045e3937a5bff0fdc2a579dbccc59c88c879",
+  "reference_model_sha256": "51294f34568b1c8df34a78612870385b441179c8d3ac16f6175eb5cdcaa9323f",
+  "runtime": "Embedded alpha sprites decoded once per editor theme; native JUCE slider owns hit testing and parameter law."
+}

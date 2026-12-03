@@ -1,0 +1,15 @@
+{
+  "floor_dbfs": -132,
+  "rows": 85,
+  "added_rows": 36,
+  "source_pitch_pixels": 21.291272683229163,
+  "extension_pixels": 766,
+  "size": [
+    618,
+    2787
+  ],
+  "approved_plate_sha256": "922d43fd50d61eb88c03e3dd2b09015cd25b3ef595ae68c20aa4579096cb28ed",
+  "unmarked_plate_sha256": "dd2f5b07bde0881ac632e6754ecff81e45f66ab8445c6c9c982d0390a49f27c9",
+  "glyph_source_sha256": "bc313b589f815fc98e5d0027b942e32f4be7d5102a6361a294a74a3aee9c001a",
+  "sha256": "31be7288a91683eece29a0ff09b3750ef7e6dd4a98513db46f7e4203b69ec8a1"
+}

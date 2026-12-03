@@ -1,0 +1,1490 @@
+{
+  "canvasWaves": [
+    {
+      "frames": 31,
+      "id": "series88-6c7c",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 27,
+        "lastPointInclusive": 30,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 131072,
+      "rootKey": 119,
+      "sourceDescriptor": 27772
+    },
+    {
+      "frames": 3972,
+      "id": "series88-7bcc",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 1353,
+        "lastPointInclusive": 3971,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 131072,
+      "rootKey": 104,
+      "sourceDescriptor": 31692
+    },
+    {
+      "frames": 13292,
+      "id": "series88-9df0",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 58,
+        "lastPointInclusive": 13291,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 131072,
+      "rootKey": 55,
+      "sourceDescriptor": 40432
+    },
+    {
+      "frames": 12827,
+      "id": "series88-9e04",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 48,
+        "lastPointInclusive": 12826,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 131072,
+      "rootKey": 60,
+      "sourceDescriptor": 40452
+    },
+    {
+      "frames": 10314,
+      "id": "series88-9e18",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 33,
+        "lastPointInclusive": 10313,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 131072,
+      "rootKey": 72,
+      "sourceDescriptor": 40472
+    },
+    {
+      "frames": 7526,
+      "id": "series88-9e2c",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 27,
+        "lastPointInclusive": 7525,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 131072,
+      "rootKey": 84,
+      "sourceDescriptor": 40492
+    },
+    {
+      "frames": 4470,
+      "id": "series88-9e40",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 31,
+        "lastPointInclusive": 4469,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 131072,
+      "rootKey": 96,
+      "sourceDescriptor": 40512
+    },
+    {
+      "frames": 9388,
+      "id": "series88-c000",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 7932,
+        "lastPointInclusive": 9387,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 131072,
+      "rootKey": 64,
+      "sourceDescriptor": 49152
+    },
+    {
+      "frames": 64040,
+      "id": "studio-0000",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 42272,
+        "lastPointInclusive": 64039,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 36,
+      "sourceDescriptor": 0
+    },
+    {
+      "frames": 63081,
+      "id": "studio-0001",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 44520,
+        "lastPointInclusive": 63080,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 43,
+      "sourceDescriptor": 1
+    },
+    {
+      "frames": 64372,
+      "id": "studio-0002",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 44954,
+        "lastPointInclusive": 64371,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 45,
+      "sourceDescriptor": 2
+    },
+    {
+      "frames": 61399,
+      "id": "studio-0003",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 40834,
+        "lastPointInclusive": 61398,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 46,
+      "sourceDescriptor": 3
+    },
+    {
+      "frames": 64180,
+      "id": "studio-0004",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 44624,
+        "lastPointInclusive": 64179,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 50,
+      "sourceDescriptor": 4
+    },
+    {
+      "frames": 57902,
+      "id": "studio-0005",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 39914,
+        "lastPointInclusive": 57901,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 57,
+      "sourceDescriptor": 5
+    },
+    {
+      "frames": 58716,
+      "id": "studio-0006",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 39967,
+        "lastPointInclusive": 58715,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 63,
+      "sourceDescriptor": 6
+    },
+    {
+      "frames": 59391,
+      "id": "studio-0007",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 40515,
+        "lastPointInclusive": 59390,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 64,
+      "sourceDescriptor": 7
+    },
+    {
+      "frames": 58998,
+      "id": "studio-0008",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 40797,
+        "lastPointInclusive": 58997,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 67,
+      "sourceDescriptor": 8
+    },
+    {
+      "frames": 58719,
+      "id": "studio-0009",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 39106,
+        "lastPointInclusive": 58718,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 69,
+      "sourceDescriptor": 9
+    },
+    {
+      "frames": 48821,
+      "id": "studio-0010",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 32498,
+        "lastPointInclusive": 48820,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 73,
+      "sourceDescriptor": 10
+    },
+    {
+      "frames": 40228,
+      "id": "studio-0011",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 29176,
+        "lastPointInclusive": 40227,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 78,
+      "sourceDescriptor": 11
+    },
+    {
+      "frames": 38206,
+      "id": "studio-0012",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 26895,
+        "lastPointInclusive": 38205,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 81,
+      "sourceDescriptor": 12
+    },
+    {
+      "frames": 36970,
+      "id": "studio-0013",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 29765,
+        "lastPointInclusive": 36969,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 84,
+      "sourceDescriptor": 13
+    },
+    {
+      "frames": 31866,
+      "id": "studio-0014",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 23373,
+        "lastPointInclusive": 31865,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 88,
+      "sourceDescriptor": 14
+    },
+    {
+      "frames": 39603,
+      "id": "studio-0015",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 26339,
+        "lastPointInclusive": 39602,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 92,
+      "sourceDescriptor": 15
+    },
+    {
+      "frames": 34491,
+      "id": "studio-0016",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 27656,
+        "lastPointInclusive": 34490,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 96,
+      "sourceDescriptor": 16
+    },
+    {
+      "frames": 26664,
+      "id": "studio-0017",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 20867,
+        "lastPointInclusive": 26663,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 102,
+      "sourceDescriptor": 17
+    },
+    {
+      "frames": 33919,
+      "id": "studio-0018",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 23389,
+        "lastPointInclusive": 33918,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 66,
+      "sourceDescriptor": 18
+    },
+    {
+      "frames": 29830,
+      "id": "studio-0019",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 20338,
+        "lastPointInclusive": 29829,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 74,
+      "sourceDescriptor": 19
+    },
+    {
+      "frames": 33088,
+      "id": "studio-0020",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 22587,
+        "lastPointInclusive": 33087,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 74,
+      "sourceDescriptor": 20
+    },
+    {
+      "frames": 31458,
+      "id": "studio-0021",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 22671,
+        "lastPointInclusive": 31457,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 80,
+      "sourceDescriptor": 21
+    },
+    {
+      "frames": 30956,
+      "id": "studio-0022",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 20609,
+        "lastPointInclusive": 30955,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 80,
+      "sourceDescriptor": 22
+    },
+    {
+      "frames": 27960,
+      "id": "studio-0023",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 21260,
+        "lastPointInclusive": 27959,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 82,
+      "sourceDescriptor": 23
+    },
+    {
+      "frames": 25204,
+      "id": "studio-0024",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 17408,
+        "lastPointInclusive": 25203,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 83,
+      "sourceDescriptor": 24
+    },
+    {
+      "frames": 28207,
+      "id": "studio-0025",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 19868,
+        "lastPointInclusive": 28206,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 86,
+      "sourceDescriptor": 25
+    },
+    {
+      "frames": 26715,
+      "id": "studio-0026",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 20573,
+        "lastPointInclusive": 26714,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 88,
+      "sourceDescriptor": 26
+    },
+    {
+      "frames": 1038,
+      "id": "studio-0452",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 1025,
+        "lastPointInclusive": 1037,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 99,
+      "sourceDescriptor": 452
+    },
+    {
+      "frames": 9058,
+      "id": "studio-0935",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 8121,
+        "lastPointInclusive": 9057,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 68,
+      "sourceDescriptor": 935
+    },
+    {
+      "frames": 5575,
+      "id": "studio-0936",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 4625,
+        "lastPointInclusive": 5574,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 73,
+      "sourceDescriptor": 936
+    },
+    {
+      "frames": 6039,
+      "id": "studio-0937",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 5055,
+        "lastPointInclusive": 6038,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 78,
+      "sourceDescriptor": 937
+    },
+    {
+      "frames": 5139,
+      "id": "studio-0938",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 4224,
+        "lastPointInclusive": 5138,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 83,
+      "sourceDescriptor": 938
+    },
+    {
+      "frames": 2203,
+      "id": "studio-0939",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 2154,
+        "lastPointInclusive": 2202,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 95,
+      "sourceDescriptor": 939
+    },
+    {
+      "frames": 15614,
+      "id": "studio-1259",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 15246,
+        "lastPointInclusive": 15613,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 41,
+      "sourceDescriptor": 1259
+    },
+    {
+      "frames": 16694,
+      "id": "studio-1260",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 16039,
+        "lastPointInclusive": 16693,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 43,
+      "sourceDescriptor": 1260
+    },
+    {
+      "frames": 15916,
+      "id": "studio-1261",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 15047,
+        "lastPointInclusive": 15915,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 50,
+      "sourceDescriptor": 1261
+    },
+    {
+      "frames": 18402,
+      "id": "studio-1262",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 18158,
+        "lastPointInclusive": 18401,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 48,
+      "sourceDescriptor": 1262
+    },
+    {
+      "frames": 16354,
+      "id": "studio-1263",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 15074,
+        "lastPointInclusive": 16353,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 53,
+      "sourceDescriptor": 1263
+    },
+    {
+      "frames": 11914,
+      "id": "studio-1264",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 10686,
+        "lastPointInclusive": 11913,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 56,
+      "sourceDescriptor": 1264
+    },
+    {
+      "frames": 10015,
+      "id": "studio-1265",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 8481,
+        "lastPointInclusive": 10014,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 56,
+      "sourceDescriptor": 1265
+    },
+    {
+      "frames": 2508,
+      "id": "studio-1266",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 2124,
+        "lastPointInclusive": 2507,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 80,
+      "sourceDescriptor": 1266
+    },
+    {
+      "frames": 22,
+      "id": "studio-1359",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 18,
+        "lastPointInclusive": 21,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 119,
+      "sourceDescriptor": 1359
+    },
+    {
+      "frames": 23396,
+      "id": "studio-1472",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 3,
+        "lastPointInclusive": 23395,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 134217728,
+      "rootKey": 31,
+      "sourceDescriptor": 1472
+    },
+    {
+      "frames": 19880,
+      "id": "studio-1473",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 3,
+        "lastPointInclusive": 19879,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 134217728,
+      "rootKey": 40,
+      "sourceDescriptor": 1473
+    },
+    {
+      "frames": 22783,
+      "id": "studio-1474",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 3,
+        "lastPointInclusive": 22782,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 134217728,
+      "rootKey": 49,
+      "sourceDescriptor": 1474
+    },
+    {
+      "frames": 14839,
+      "id": "studio-1475",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 3,
+        "lastPointInclusive": 14838,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 134217728,
+      "rootKey": 58,
+      "sourceDescriptor": 1475
+    },
+    {
+      "frames": 9341,
+      "id": "studio-1476",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 3,
+        "lastPointInclusive": 9340,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 134217728,
+      "rootKey": 67,
+      "sourceDescriptor": 1476
+    },
+    {
+      "frames": 7576,
+      "id": "studio-1477",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 3,
+        "lastPointInclusive": 7575,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 134217728,
+      "rootKey": 73,
+      "sourceDescriptor": 1477
+    },
+    {
+      "frames": 8933,
+      "id": "studio-1478",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 3,
+        "lastPointInclusive": 8932,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 134217728,
+      "rootKey": 79,
+      "sourceDescriptor": 1478
+    },
+    {
+      "frames": 5957,
+      "id": "studio-1479",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 3,
+        "lastPointInclusive": 5956,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 134217728,
+      "rootKey": 86,
+      "sourceDescriptor": 1479
+    },
+    {
+      "frames": 4074,
+      "id": "studio-1480",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 3,
+        "lastPointInclusive": 4073,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 134217728,
+      "rootKey": 91,
+      "sourceDescriptor": 1480
+    },
+    {
+      "frames": 2039,
+      "id": "studio-1481",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 3,
+        "lastPointInclusive": 2038,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "ping-pong",
+      "predictorDivisor": 134217728,
+      "rootKey": 103,
+      "sourceDescriptor": 1481
+    },
+    {
+      "frames": 1202,
+      "id": "studio-1704",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 1136,
+        "lastPointInclusive": 1201,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 82,
+      "sourceDescriptor": 1704
+    },
+    {
+      "frames": 1610,
+      "id": "studio-1705",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 1580,
+        "lastPointInclusive": 1609,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 84,
+      "sourceDescriptor": 1705
+    },
+    {
+      "frames": 1866,
+      "id": "studio-1706",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 1839,
+        "lastPointInclusive": 1865,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 86,
+      "sourceDescriptor": 1706
+    },
+    {
+      "frames": 4518,
+      "id": "studio-1707",
+      "initialPoint": 0,
+      "loop": {
+        "firstPoint": 3716,
+        "lastPointInclusive": 4517,
+        "sourceDeltaSum": 0
+      },
+      "playbackMode": "forward",
+      "predictorDivisor": 134217728,
+      "rootKey": 85,
+      "sourceDescriptor": 1707
+    },
+    {
+      "frames": 3320,
+      "id": "studio-1708",
+      "initialPoint": 0,
+      "loop": null,
+      "playbackMode": "one-shot",
+      "predictorDivisor": 134217728,
+      "rootKey": 85,
+      "sourceDescriptor": 1708
+    },
+    {
+      "frames": 5489,
+      "id": "studio-1709",
+      "initialPoint": 0,
+      "loop": null,
+      "playbackMode": "one-shot",
+      "predictorDivisor": 134217728,
+      "rootKey": 80,
+      "sourceDescriptor": 1709
+    },
+    {
+      "frames": 5173,
+      "id": "studio-1710",
+      "initialPoint": 0,
+      "loop": null,
+      "playbackMode": "one-shot",
+      "predictorDivisor": 134217728,
+      "rootKey": 85,
+      "sourceDescriptor": 1710
+    },
+    {
+      "frames": 4645,
+      "id": "studio-1711",
+      "initialPoint": 0,
+      "loop": null,
+      "playbackMode": "one-shot",
+      "predictorDivisor": 134217728,
+      "rootKey": 90,
+      "sourceDescriptor": 1711
+    },
+    {
+      "frames": 7525,
+      "id": "studio-1712",
+      "initialPoint": 0,
+      "loop": null,
+      "playbackMode": "one-shot",
+      "predictorDivisor": 134217728,
+      "rootKey": 88,
+      "sourceDescriptor": 1712
+    },
+    {
+      "frames": 7564,
+      "id": "studio-1713",
+      "initialPoint": 0,
+      "loop": null,
+      "playbackMode": "one-shot",
+      "predictorDivisor": 134217728,
+      "rootKey": 88,
+      "sourceDescriptor": 1713
+    },
+    {
+      "frames": 8027,
+      "id": "studio-1714",
+      "initialPoint": 0,
+      "loop": null,
+      "playbackMode": "one-shot",
+      "predictorDivisor": 134217728,
+      "rootKey": 93,
+      "sourceDescriptor": 1714
+    },
+    {
+      "frames": 8104,
+      "id": "studio-1715",
+      "initialPoint": 0,
+      "loop": null,
+      "playbackMode": "one-shot",
+      "predictorDivisor": 134217728,
+      "rootKey": 96,
+      "sourceDescriptor": 1715
+    }
+  ],
+  "patches": [
+    {
+      "bankMsb": 0,
+      "id": "roland.scva.sc8820-map.msb000.pc001",
+      "map": 4,
+      "noteBindings": 256,
+      "partials": [
+        {
+          "keyRanges": [
+            {
+              "asset": "studio-0000",
+              "keyFirst": 0,
+              "keyLast": 29
+            },
+            {
+              "asset": "studio-0001",
+              "keyFirst": 30,
+              "keyLast": 35
+            },
+            {
+              "asset": "studio-0002",
+              "keyFirst": 36,
+              "keyLast": 39
+            },
+            {
+              "asset": "studio-0003",
+              "keyFirst": 40,
+              "keyLast": 44
+            },
+            {
+              "asset": "studio-0004",
+              "keyFirst": 45,
+              "keyLast": 49
+            },
+            {
+              "asset": "studio-0005",
+              "keyFirst": 50,
+              "keyLast": 54
+            },
+            {
+              "asset": "studio-0006",
+              "keyFirst": 55,
+              "keyLast": 59
+            },
+            {
+              "asset": "studio-0007",
+              "keyFirst": 60,
+              "keyLast": 62
+            },
+            {
+              "asset": "studio-0008",
+              "keyFirst": 63,
+              "keyLast": 65
+            },
+            {
+              "asset": "studio-0009",
+              "keyFirst": 66,
+              "keyLast": 69
+            },
+            {
+              "asset": "studio-0010",
+              "keyFirst": 70,
+              "keyLast": 72
+            },
+            {
+              "asset": "studio-0011",
+              "keyFirst": 73,
+              "keyLast": 77
+            },
+            {
+              "asset": "studio-0012",
+              "keyFirst": 78,
+              "keyLast": 81
+            },
+            {
+              "asset": "studio-0013",
+              "keyFirst": 82,
+              "keyLast": 85
+            },
+            {
+              "asset": "studio-0014",
+              "keyFirst": 86,
+              "keyLast": 90
+            },
+            {
+              "asset": "studio-0015",
+              "keyFirst": 91,
+              "keyLast": 95
+            },
+            {
+              "asset": "studio-0016",
+              "keyFirst": 96,
+              "keyLast": 101
+            },
+            {
+              "asset": "studio-0017",
+              "keyFirst": 102,
+              "keyLast": 127
+            }
+          ],
+          "sourceMultisample": 0,
+          "sourceSlot": 0
+        },
+        {
+          "keyRanges": [
+            {
+              "asset": "studio-0000",
+              "keyFirst": 0,
+              "keyLast": 29
+            },
+            {
+              "asset": "studio-0001",
+              "keyFirst": 30,
+              "keyLast": 35
+            },
+            {
+              "asset": "studio-0002",
+              "keyFirst": 36,
+              "keyLast": 39
+            },
+            {
+              "asset": "studio-0003",
+              "keyFirst": 40,
+              "keyLast": 44
+            },
+            {
+              "asset": "studio-0004",
+              "keyFirst": 45,
+              "keyLast": 49
+            },
+            {
+              "asset": "studio-0018",
+              "keyFirst": 50,
+              "keyLast": 54
+            },
+            {
+              "asset": "studio-0019",
+              "keyFirst": 55,
+              "keyLast": 59
+            },
+            {
+              "asset": "studio-0020",
+              "keyFirst": 60,
+              "keyLast": 62
+            },
+            {
+              "asset": "studio-0021",
+              "keyFirst": 63,
+              "keyLast": 65
+            },
+            {
+              "asset": "studio-0022",
+              "keyFirst": 66,
+              "keyLast": 69
+            },
+            {
+              "asset": "studio-0023",
+              "keyFirst": 70,
+              "keyLast": 72
+            },
+            {
+              "asset": "studio-0024",
+              "keyFirst": 73,
+              "keyLast": 77
+            },
+            {
+              "asset": "studio-0025",
+              "keyFirst": 78,
+              "keyLast": 81
+            },
+            {
+              "asset": "studio-0026",
+              "keyFirst": 82,
+              "keyLast": 85
+            },
+            {
+              "asset": "studio-0014",
+              "keyFirst": 86,
+              "keyLast": 90
+            },
+            {
+              "asset": "studio-0015",
+              "keyFirst": 91,
+              "keyLast": 95
+            },
+            {
+              "asset": "studio-0016",
+              "keyFirst": 96,
+              "keyLast": 101
+            },
+            {
+              "asset": "studio-0017",
+              "keyFirst": 102,
+              "keyLast": 127
+            }
+          ],
+          "sourceMultisample": 1,
+          "sourceSlot": 1
+        }
+      ],
+      "programZeroBased": 0
+    },
+    {
+      "bankMsb": 1,
+      "id": "roland.scva.sc8820-map.msb001.pc097",
+      "map": 4,
+      "noteBindings": 256,
+      "partials": [
+        {
+          "keyRanges": [
+            {
+              "asset": "studio-1472",
+              "keyFirst": 0,
+              "keyLast": 37
+            },
+            {
+              "asset": "studio-1473",
+              "keyFirst": 38,
+              "keyLast": 46
+            },
+            {
+              "asset": "studio-1474",
+              "keyFirst": 47,
+              "keyLast": 53
+            },
+            {
+              "asset": "studio-1475",
+              "keyFirst": 54,
+              "keyLast": 62
+            },
+            {
+              "asset": "studio-1476",
+              "keyFirst": 63,
+              "keyLast": 69
+            },
+            {
+              "asset": "studio-1477",
+              "keyFirst": 70,
+              "keyLast": 76
+            },
+            {
+              "asset": "studio-1478",
+              "keyFirst": 77,
+              "keyLast": 83
+            },
+            {
+              "asset": "studio-1479",
+              "keyFirst": 84,
+              "keyLast": 89
+            },
+            {
+              "asset": "studio-1480",
+              "keyFirst": 90,
+              "keyLast": 97
+            },
+            {
+              "asset": "studio-1481",
+              "keyFirst": 98,
+              "keyLast": 107
+            },
+            {
+              "asset": "studio-1359",
+              "keyFirst": 108,
+              "keyLast": 127
+            }
+          ],
+          "sourceMultisample": 211,
+          "sourceSlot": 0
+        },
+        {
+          "keyRanges": [
+            {
+              "asset": "studio-0935",
+              "keyFirst": 0,
+              "keyLast": 62
+            },
+            {
+              "asset": "studio-0936",
+              "keyFirst": 63,
+              "keyLast": 65
+            },
+            {
+              "asset": "studio-0937",
+              "keyFirst": 66,
+              "keyLast": 70
+            },
+            {
+              "asset": "studio-0938",
+              "keyFirst": 71,
+              "keyLast": 85
+            },
+            {
+              "asset": "studio-0939",
+              "keyFirst": 86,
+              "keyLast": 127
+            }
+          ],
+          "sourceMultisample": 128,
+          "sourceSlot": 1
+        }
+      ],
+      "programZeroBased": 96
+    },
+    {
+      "bankMsb": 0,
+      "id": "roland.scva.sc88pro-map.msb000.pc034",
+      "map": 3,
+      "noteBindings": 128,
+      "partials": [
+        {
+          "keyRanges": [
+            {
+              "asset": "studio-1259",
+              "keyFirst": 0,
+              "keyLast": 25
+            },
+            {
+              "asset": "studio-1260",
+              "keyFirst": 26,
+              "keyLast": 33
+            },
+            {
+              "asset": "studio-1261",
+              "keyFirst": 34,
+              "keyLast": 39
+            },
+            {
+              "asset": "studio-1262",
+              "keyFirst": 40,
+              "keyLast": 41
+            },
+            {
+              "asset": "studio-1263",
+              "keyFirst": 42,
+              "keyLast": 47
+            },
+            {
+              "asset": "studio-1264",
+              "keyFirst": 48,
+              "keyLast": 51
+            },
+            {
+              "asset": "studio-1265",
+              "keyFirst": 52,
+              "keyLast": 78
+            },
+            {
+              "asset": "studio-1266",
+              "keyFirst": 79,
+              "keyLast": 93
+            },
+            {
+              "asset": "studio-0452",
+              "keyFirst": 94,
+              "keyLast": 127
+            }
+          ],
+          "sourceMultisample": 179,
+          "sourceSlot": 0
+        }
+      ],
+      "programZeroBased": 33
+    },
+    {
+      "bankMsb": 0,
+      "id": "roland.scva.sc88pro-map.msb000.pc046",
+      "map": 3,
+      "noteBindings": 128,
+      "partials": [
+        {
+          "keyRanges": [
+            {
+              "asset": "studio-1704",
+              "keyFirst": 0,
+              "keyLast": 35
+            },
+            {
+              "asset": "studio-1705",
+              "keyFirst": 36,
+              "keyLast": 44
+            },
+            {
+              "asset": "studio-1706",
+              "keyFirst": 45,
+              "keyLast": 51
+            },
+            {
+              "asset": "studio-1707",
+              "keyFirst": 52,
+              "keyLast": 58
+            },
+            {
+              "asset": "studio-1708",
+              "keyFirst": 59,
+              "keyLast": 63
+            },
+            {
+              "asset": "studio-1709",
+              "keyFirst": 64,
+              "keyLast": 67
+            },
+            {
+              "asset": "studio-1710",
+              "keyFirst": 68,
+              "keyLast": 74
+            },
+            {
+              "asset": "studio-1711",
+              "keyFirst": 75,
+              "keyLast": 77
+            },
+            {
+              "asset": "studio-1712",
+              "keyFirst": 78,
+              "keyLast": 82
+            },
+            {
+              "asset": "studio-1713",
+              "keyFirst": 83,
+              "keyLast": 85
+            },
+            {
+              "asset": "studio-1714",
+              "keyFirst": 86,
+              "keyLast": 89
+            },
+            {
+              "asset": "studio-1715",
+              "keyFirst": 90,
+              "keyLast": 127
+            }
+          ],
+          "sourceMultisample": 243,
+          "sourceSlot": 0
+        }
+      ],
+      "programZeroBased": 45
+    },
+    {
+      "bankMsb": 0,
+      "id": "roland.sc88.sc88-map.msb000.pc090",
+      "map": 2,
+      "noteBindings": 128,
+      "partials": [
+        {
+          "keyRanges": [
+            {
+              "asset": "series88-9df0",
+              "keyFirst": 0,
+              "keyLast": 54
+            },
+            {
+              "asset": "series88-9e04",
+              "keyFirst": 55,
+              "keyLast": 67
+            },
+            {
+              "asset": "series88-9e18",
+              "keyFirst": 68,
+              "keyLast": 78
+            },
+            {
+              "asset": "series88-9e2c",
+              "keyFirst": 79,
+              "keyLast": 90
+            },
+            {
+              "asset": "series88-9e40",
+              "keyFirst": 91,
+              "keyLast": 102
+            },
+            {
+              "asset": "series88-7bcc",
+              "keyFirst": 103,
+              "keyLast": 112
+            },
+            {
+              "asset": "series88-6c7c",
+              "keyFirst": 113,
+              "keyLast": 127
+            }
+          ],
+          "sourceMultisample": 7468,
+          "sourceSlot": 0
+        }
+      ],
+      "programZeroBased": 89
+    },
+    {
+      "bankMsb": 0,
+      "id": "roland.sc88.sc88-map.msb000.pc118",
+      "map": 2,
+      "noteBindings": 128,
+      "partials": [
+        {
+          "keyRanges": [
+            {
+              "asset": "series88-c000",
+              "keyFirst": 0,
+              "keyLast": 127
+            }
+          ],
+          "sourceMultisample": 12780,
+          "sourceSlot": 0
+        }
+      ],
+      "programZeroBased": 117
+    }
+  ],
+  "schema": 1
+}

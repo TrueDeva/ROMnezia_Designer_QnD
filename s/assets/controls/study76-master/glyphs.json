@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "study": 76,
+  "approved_scene_sha256": "1a91c81d827958b03ddbf302cc2057ff53fdca6f4f4894c8258746222b6ca10e",
+  "exporter_sha256": "085141f747b07745dc1a7b0dbe66e185355fadb72d2fbd708e7cfe156f65c261",
+  "plate_sha256": "dd2f5b07bde0881ac632e6754ecff81e45f66ab8445c6c9c982d0390a49f27c9",
+  "header_sha256": "bc313b589f815fc98e5d0027b942e32f4be7d5102a6361a294a74a3aee9c001a",
+  "blender": "5.2.1 LTS",
+  "coordinates": "Enclosure-normalized x and y with top-left origin. Exact source mesh outlines projected without resampling or simplification.",
+  "roles": [
+    "peak",
+    "rmsLeft",
+    "rmsRight",
+    "gain",
+    "grLeft",
+    "grRight",
+    "lim"
+  ],
+  "shape_count": 331,
+  "vertices": 10160,
+  "off_segments": 16,
+  "static_scale_marks": 18,
+  "scope": "Packed font data and outlines are excluded. Mirrored RMS punctuation exports only its placement rectangles."
+}

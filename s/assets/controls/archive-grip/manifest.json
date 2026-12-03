@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "date": "2026-10-09",
+  "blender_version": "5.2.1 LTS",
+  "direction": "Archive grip",
+  "selection": {
+    "primary": "Saddle",
+    "secondary": "Console"
+  },
+  "runtime": "Two embedded cap PNGs decoded once per editor theme; recessed slots painted in JUCE",
+  "roles": {
+    "saddle": "Selected layer Level/Pan/Transpose, TVA/TVF and Master gain",
+    "console": "Compact backend/master effect amounts"
+  },
+  "study_scene_sha256": "b36de3953cdad992bdb4d64c488c6ffb2ec8184ed9bd580e0efb504856cea25e",
+  "export_script_sha256": "f7133928bdc89b245fc4265d64ef3c3521fdee27f19bdab2c6f7e818fec5b87d",
+  "brand_evidence": [
+    {
+      "note": "Discovery/Evidence/Vertical Fader Contact Stack.md",
+      "sha256": "d870a97c7424559fe078f167cc66263b3ddc46b52334f6c90c6444434026a6b2"
+    },
+    {
+      "note": "Discovery/Observations/Wear Must Explain Mechanics.md",
+      "sha256": "adedb396312c6ab681fd2e705b3b49291c093b87b23f96be1b560f7af3f6999d"
+    },
+    {
+      "note": "Discovery/Observations/Interface Shadows Should Arise From Operative Geometry.md",
+      "sha256": "5e0b21053aa5ee913e313ff016d7f609ecb888a22e6f1d9a67412b73dabc5ffb"
+    },
+    {
+      "note": "Decisions/2026-07-23-indoor-summer-warm-semi-diffused-contrast.md",
+      "sha256": "4b9b02d6cc8dc01af9ddebd6ce0d40a3b70e206ceab34c3169d1a3fa8497148c"
+    }
+  ],
+  "files": [
+    {
+      "file": "saddle-cap.png",
+      "width": 144,
+      "height": 200,
+      "sha256": "55938e14894abd74e11b925421823393a5d8e55d816bcb056bb693c3ab7b2fee"
+    },
+    {
+      "file": "console-cap.png",
+      "width": 160,
+      "height": 128,
+      "sha256": "3d9ea6736d70ff643b27c291d0fa2e92c43aeefd4c76eb8b6b4a8d9c5b3cceaa"
+    },
+    {
+      "file": "NOTICE.txt",
+      "sha256": "69af64efeda4ae55ba8d4571ff0383114798a5c09c28a3e1647c0ad753d7bc4f"
+    }
+  ],
+  "product_version": "0.4.5",
+  "owner_decision": "Wooden support rails removed. Retain Saddle primary and Console secondary over charcoal recessed slots."
+}

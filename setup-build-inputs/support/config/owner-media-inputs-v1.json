@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "family": "GS WaveSets",
+      "filename": "vsc55.dat",
+      "sidecar": "vsc55.dat",
+      "placement": "vsc55.dat",
+      "bytes": 1807804,
+      "sha256": "397804c02ec7b1fc57b842fd6a1a331ebf9962404538b57f2c8d01732e6647cb"
+    },
+    {
+      "family": "GS WaveSets",
+      "filename": "vsc88.dat",
+      "sidecar": "vsc88.dat",
+      "placement": "vsc88.dat",
+      "bytes": 2820984,
+      "sha256": "9c37024333e0f7fb26c4be20ad0bf50368fb3baf83ed9719fedbb249abb4d9f2"
+    },
+    {
+      "family": "GS WaveSets",
+      "filename": "vsc88pro.dat",
+      "sidecar": "vsc88pro.dat",
+      "placement": "vsc88pro.dat",
+      "bytes": 3965564,
+      "sha256": "add215cbb6be16d50d589b8743d740a1645baf37d924d2cda7594659ad3f8393"
+    },
+    {
+      "family": "GS WaveSets",
+      "filename": "VSC.vxd",
+      "sidecar": "VSC.vxd",
+      "placement": "VSC.vxd",
+      "bytes": 974114,
+      "sha256": "c3319959859469ada4718d1af6a03bdb5559ad006b728070ef8ac867908bc439"
+    },
+    {
+      "family": "General MIDI",
+      "filename": "gm16.dls",
+      "sidecar": "gm16.dls",
+      "placement": "gm16.dls",
+      "bytes": 3440660,
+      "sha256": "3229b09b9d7d9f3f4793b0d9b34fe6abc75cfa4a2503c0c90f43ff651ba7f2c0"
+    },
+    {
+      "family": "General MIDI",
+      "filename": "dmsynth.dll",
+      "sidecar": "dmsynth.dll",
+      "placement": "dmsynth.dll",
+      "bytes": 65536,
+      "sha256": "d7d01a5acb8873ff0b4d8f935ab282f7276a54d0fa0a68eac45257ce08de16bf"
+    },
+    {
+      "family": "88-series and virtual Canvas",
+      "filename": "control.bin",
+      "sidecar": "control.bin",
+      "placement": "SC-88/v1.00/control.bin",
+      "bytes": 524288,
+      "sha256": "875f561d009fba79296c745b02a83df91105346e292f575d16cf484a17b85be8"
+    },
+    {
+      "family": "88-series and virtual Canvas",
+      "filename": "wave.bin",
+      "sidecar": "wave.bin",
+      "placement": "SC-88/v1.00/wave.bin",
+      "bytes": 8388608,
+      "sha256": "8112d08d0a847c2308a29cb11217f23f8c3ecaf4127a028ca3b46e7b7debafa1"
+    },
+    {
+      "family": "88-series and virtual Canvas",
+      "filename": "SCCore.dll",
+      "sidecar": "SCCore.dll",
+      "placement": "Sound-Canvas-VA/v1.1.6-reference/SCCore.dll",
+      "bytes": 27347456,
+      "sha256": "117e6aa147a96fbde5e10d2caf16c89965acc1e44235fd245992216cc620bdb1"
+    },
+    {
+      "family": "55 Series",
+      "filename": "control.rom",
+      "sidecar": "SC-55-control.rom",
+      "placement": "SC-55/v1.21/control.rom",
+      "bytes": 262144,
+      "sha256": "effc6132d68f7e300aaef915ccdd08aba93606c22d23e580daf9ea6617913af1"
+    },
+    {
+      "family": "55 Series",
+      "filename": "cpu.rom",
+      "sidecar": "cpu.rom",
+      "placement": "SC-55/v1.21/cpu.rom",
+      "bytes": 32768,
+      "sha256": "7e1bacd1d7c62ed66e465ba05597dcd60dfc13fc23de0287fdbce6cf906c6544"
+    },
+    {
+      "family": "55 Series",
+      "filename": "wave-a.rom",
+      "sidecar": "wave-a.rom",
+      "placement": "SC-55/v1.21/wave-a.rom",
+      "bytes": 1048576,
+      "sha256": "5655509a531804f97ea2d7ef05b8fec20ebf46216b389a84c44169257a4d2007"
+    },
+    {
+      "family": "55 Series",
+      "filename": "wave-b.rom",
+      "sidecar": "wave-b.rom",
+      "placement": "SC-55/v1.21/wave-b.rom",
+      "bytes": 1048576,
+      "sha256": "c655b159792d999b90df9e4fa782cf56411ba1eaa0bb3ac2bdaf09e1391006b1"
+    },
+    {
+      "family": "55 Series",
+      "filename": "wave-c.rom",
+      "sidecar": "wave-c.rom",
+      "placement": "SC-55/v1.21/wave-c.rom",
+      "bytes": 1048576,
+      "sha256": "334b2d16be3c2362210fdbec1c866ad58badeb0f84fd9bf5d0ac599baf077cc2"
+    },
+    {
+      "family": "LA instruments",
+      "filename": "control.rom",
+      "sidecar": "MT-32-control.rom",
+      "placement": "Roland-LA/MT-32/old-v1.07/control.rom",
+      "bytes": 65536,
+      "sha256": "a73a06c23ed38370e58a11fb1b86f7ea4c547061a60d7aa62bae446235fd2dff"
+    },
+    {
+      "family": "LA instruments",
+      "filename": "pcm.rom",
+      "sidecar": "pcm.rom",
+      "placement": "Roland-LA/MT-32/old-v1.07/pcm.rom",
+      "bytes": 524288,
+      "sha256": "d9164063f293410cf33f2f64cdcea6893b44723fe41938e07ec9aef58b406238"
+    },
+    {
+      "family": "Experimental Oboe",
+      "filename": "xs289a0.ic07",
+      "sidecar": "xs289a0.ic07",
+      "placement": "xs289a0.ic07",
+      "bytes": 524288,
+      "sha256": "e02a5b068e44cf4d50726986a9cddfd7e5f0955f79ed89a707536cbb1a5a513d"
+    },
+    {
+      "family": "Experimental Oboe",
+      "filename": "xr709a0.ic11",
+      "sidecar": "xr709a0.ic11",
+      "placement": "xr709a0.ic11",
+      "bytes": 4194304,
+      "sha256": "9756a9371d3c057b6fd7e1d6716c5e31fac9515356d056ab1ce651306a53ace9"
+    }
+  ]
+}

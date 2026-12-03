@@ -1,0 +1,61 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ROMnezia-QnD-Setup</AssemblyName>
+    <AssemblyTitle>ROMnézia QnD Setup</AssemblyTitle>
+    <Product>ROMnézia QnD</Product>
+    <Description>ROMnézia QnD Setup</Description>
+    <!-- The historical archive artwork is enabled for local builds. -->
+    <QndEnableHistoricalGlyphArtwork Condition="'$(QndEnableHistoricalGlyphArtwork)' == ''">true</QndEnableHistoricalGlyphArtwork>
+    <ApplicationIcon Condition="'$(QndEnableHistoricalGlyphArtwork)' == 'true'">$(MSBuildThisFileDirectory)../../../assets/brand/archive-seal.ico</ApplicationIcon>
+    <QndSetupVersionRecord Condition="'$(QndSetupVersionRecord)' == ''">$(MSBuildThisFileDirectory)../../../config/version.json</QndSetupVersionRecord>
+    <_QndVersionRecord>$([System.IO.File]::ReadAllText('$(QndSetupVersionRecord)'))</_QndVersionRecord>
+    <_QndProductVersion>$([System.Text.RegularExpressions.Regex]::Match('$(_QndVersionRecord)', '&quot;product_version&quot;\s*:\s*&quot;([0-9]+\.[0-9]+\.[0-9]+)&quot;').Groups[1].Value)</_QndProductVersion>
+    <Version>$(_QndProductVersion)</Version>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <QndInstrumentCaseArtRoot Condition="'$(QndInstrumentCaseArtRoot)' == ''">$(MSBuildThisFileDirectory)art</QndInstrumentCaseArtRoot>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="$(QndInstrumentCaseArtRoot)/instrument-case-*.png" LogicalName="QndSetup.Art.%(Filename)%(Extension)" />
+    <Content Include="../../SetupMedia.py" Link="support/installer/SetupMedia.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../Setup-QnD.py;../WindowsRuntime.py;../WindowsPayload.py;../WindowsLibrary.py;../ProgramPackage.py" Link="support/installer/windows/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../../scripts/Check-OwnerMedia.py;../../../scripts/Prepare-Gm98GeneratedLibrary.py;../../../scripts/Prepare-Sc55GeneratedLibrary.py;../../../scripts/Prepare-Mu10GeneratedLibrary.py;../../../scripts/Prepare-Mt32GeneratedLibrary.py;../../../scripts/Prepare-CanvasGeneratedLibrary.py;../../../scripts/Prepare-VirtualBankGeneratedLibrary.py;../../../scripts/CanvasNoiseFit.py;../../../scripts/Gm98NoiseFit.py;../../../scripts/Project-Gm98GeneratedControls.py"
+             Link="support/scripts/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../../scripts/Prepare-CanvasFullGeneratedLibrary.py;../../../scripts/CanvasFullNoiseFit.py;../../../scripts/Plan-CanvasWaveFits.py;../../../scripts/Plan-CanvasSetupLibrary.py"
+             Link="support/scripts/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../../scripts/Prepare-VirtualBankFullGeneratedLibrary.py;../../../scripts/VirtualFullNoiseFit.py"
+             Link="support/scripts/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../../scripts/AudioWarhol.py;../../../scripts/AudioWarholPreparation.py;../../../scripts/SetupSynthesisPreview.py"
+             Link="support/scripts/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../../scripts/Project-VirtualBankDriverTables.py" Link="support/scripts/Project-VirtualBankDriverTables.py"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(QndSetupVersionRecord)" Link="support/config/version.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../../config/owner-media-inputs-v1.json;../../../config/windows-vc-runtime.json;../../../config/la-tones-factory-v1.json;../../../config/la-tones-full-v2.json;../../../config/canvas-factory-v1.json;../../../config/canvas-full-factory-v2.json;../../../config/virtual-bank-factory-v1.json;../../../config/virtual-bank-full-v2.json"
+             Link="support/config/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../../docs/installer-missing-files.txt.in" Link="support/docs/installer-missing-files.txt.in"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../../docs/licenses/Munt-SHA1-Notice.txt;../../../docs/licenses/Third-Party-Library-Notices.txt"
+             Link="support/docs/licenses/%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../../LICENSE;../../../docs/JUCE-LICENSE.md;../../../docs/EMUSC-COPYING;../../../docs/EMUSC-COPYING.LESSER;../../../docs/MUNT-COPYING.txt;../../../docs/MUNT-COPYING.LESSER.txt;../../../docs/licenses/TabulaSonora-spec-BSD-3-Clause.txt;../../../docs/licenses/QnD-Authored-Effects-MIT.txt;../../../docs/licenses/MooD-X-PSX.txt;../../../docs/licenses/Setup-Projector-Notices.md"
+             Link="support/docs/licenses/%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(QndEnableHistoricalGlyphArtwork)' == 'true'">
+    <EmbeddedResource Include="../../../assets/brand/archive-seal-256.png" LogicalName="QndSetup.Art.archive-seal-256.png" />
+    <EmbeddedResource Include="../../../assets/brand/archive-seal.ico" LogicalName="QndSetup.Art.archive-seal.ico" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(QndSetupPayload)' != ''">
+    <EmbeddedResource Include="$(QndSetupPayload)" LogicalName="Qnd.Setup.Payload" />
+    <Content Update="@(Content)" CopyToOutputDirectory="Never" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+  <Target Name="ValidateQndProductVersion" BeforeTargets="PrepareForBuild">
+    <Error Condition="'$(_QndProductVersion)' == ''" Text="config/version.json must specify a numeric product_version." />
+  </Target>
+</Project>

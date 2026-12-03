@@ -1,0 +1,67 @@
+{
+  "artwork": "QnD authored satin powder coat, smoked phenolic and Hot Elbow corners",
+  "blender": "5.2.1 LTS",
+  "assetRevision": 4,
+  "sourceStudies": {
+    "qnd-chassis-studies.blend": "9f984e77d8909751d21e13024488678f80b088c0caf1982083899a1e99f2bc25",
+    "qnd-phenolic-matched-grain.blend": "478838628852b0cee2035052f87980680318dcca9d727fea2fa5a521a1d7bd0a",
+    "rpg-block-plaque.blend": "d70aaa1386496c938558991ce31636b77d1019ecd17d2be5d1ef661ee59e4d10"
+  },
+  "export": "Run Export-ChassisArt.py with the satin chassis study in headless Blender, then Pack-ConsoleArt.py from the same preview output directory.",
+  "editorArtOnly": true,
+  "files": {
+    "console_chassis.png": {
+      "bytes": 1917583,
+      "sha256": "0af5345b24dabce9842ef126d8a4512c1d0f0f80b6a57f364b700450b90ef388",
+      "size": [
+        2010,
+        1410
+      ]
+    },
+    "console_hot_elbows.png": {
+      "bytes": 135451,
+      "sha256": "66bb178aa989475b12f2700a21dde60a2bb972bb3bc848a2218ae87b1a958811",
+      "size": [
+        1518,
+        144
+      ]
+    },
+    "console_layer_panels.png": {
+      "bytes": 1491282,
+      "sha256": "d4344b9c9fd12f127bb275c165473184aed127f23f9cdb1b1925b6c0bbe44485",
+      "size": [
+        1649,
+        1386
+      ]
+    },
+    "console_panels.png": {
+      "bytes": 519078,
+      "sha256": "9634ae9f3e64f635b68cc30601df32be7a9650a4ba6ca1a430928633a954f874",
+      "size": [
+        1340,
+        940
+      ]
+    },
+    "console_version_plaque.png": {
+      "bytes": 120213,
+      "sha256": "53db3efd65c30958299cd9e9a9fcc6db56c474b30d93a5005b36be517f4798ec",
+      "size": [
+        584,
+        216
+      ],
+      "export": "Run Export-VersionPlaque.py in Blender with rpg-block-plaque.blend open and pass -- followed by the output PNG path.",
+      "glyphOrder": "QnDvV0123456789.",
+      "pixelsPerUnit": 4
+    }
+  },
+  "masterEffectsPanel": {
+    "pigment": "#69262E",
+    "tile": [
+      579,
+      588,
+      545,
+      154
+    ],
+    "export": "Run Export-MasterPanel.py with the satin chassis study and the existing console atlas."
+  }
+}

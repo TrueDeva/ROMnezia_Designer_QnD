@@ -1,0 +1,26 @@
+{
+  "study": "valley-wheel-amber-contrast-20261123",
+  "blender": "5.2.1 LTS",
+  "modelScriptSha256": "36842e62ec9dc486f5c4ea46e652f4d571c14bcb653b684830881a51382e2451",
+  "blenderSceneSha256": "0c1acc8c4dd42cfc03e44e8e32984f8df3e4321f1915ce9e7e46fe021e28edd3",
+  "frames": 41,
+  "columns": 8,
+  "tileSize": [
+    84,
+    216
+  ],
+  "renderAngles": [
+    -0.712,
+    0.712
+  ],
+  "files": {
+    "performance_wheel_mod.png": {
+      "sha256": "15ef951a5806571eb322bd626dc11640c9f3cdc08952b9af4de705a878071849",
+      "bytes": 639984
+    },
+    "performance_wheel_pitch.png": {
+      "sha256": "0791e43bcc4d30d6e4253c9518f74647c4bee20bf4081b582f0f5e83cdd53e12",
+      "bytes": 628747
+    }
+  }
+}

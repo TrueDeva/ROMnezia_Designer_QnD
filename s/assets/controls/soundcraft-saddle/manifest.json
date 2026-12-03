@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "date": "2026-11-07",
+  "product_version": "0.4.42",
+  "direction": "Soundcraft-reference Gehenna saddle",
+  "reference": "https://www.fullcompass.com/prod/114764-soundcraft-ka0348-02-black-fader-knob-for-series-4-5",
+  "author": "Gergely Szalay / Gehenna 2035",
+  "license": "AGPL-3.0-only",
+  "blender_version": "5.2.1 LTS",
+  "scope": "Authored shape-and-sheen interpretation for the central vertical master output fader; no photo/CAD texture or physical dimension claim.",
+  "runtime": "One embedded alpha PNG decoded once per editor theme; JUCE owns control/value/gesture behavior.",
+  "render": {
+    "view": "near-frontal",
+    "width": 320,
+    "height": 400,
+    "camera": [
+      0,
+      -4.2,
+      27
+    ],
+    "target": [
+      0,
+      0,
+      0.32
+    ],
+    "orthographic_scale": 3.35,
+    "samples": 96,
+    "engine": "Cycles",
+    "alpha_bounds": [
+      51,
+      17,
+      269,
+      382
+    ],
+    "index_position_normalized": [
+      0.5,
+      0.5
+    ]
+  },
+  "review_source": {
+    "model": "soundcraft-saddle-model.blend",
+    "sha256": "6ffcd3d837453000da936875f1133b89252fd2bad873658e56adf95d28b2386a"
+  },
+  "files": [
+    {
+      "file": "soundcraft_saddle.png",
+      "bytes": 113257,
+      "sha256": "e79e51bb5ebe3c895695fb3325108221aff797ce7cf4c38d557f25e9c30e8769"
+    },
+    {
+      "file": "render.py",
+      "bytes": 8299,
+      "sha256": "d750473ca85066751c30cbbe8b98acbeac1115b6defd1c2eab5f7d03413b1501"
+    },
+    {
+      "file": "NOTICE.md",
+      "bytes": 1043,
+      "sha256": "6bb54dfbcd8d57e72caeb7b5d3ff49d3034587439aa07a4f52745e1178a379d6"
+    }
+  ]
+}

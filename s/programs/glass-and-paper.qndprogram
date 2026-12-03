@@ -1,0 +1,14 @@
+<QNDProgram schema="1" name="Glass and Paper" masterGain="-3" mediaFolder="">
+  <Layer patchId="roland.vsc32.sc88pro.msb000.pc089" gain="-12" pan="-0.10" transpose="0" mute="0" solo="0" fx0="0.0" fx1="0.0" fx2="0.12" fx3="0.12" />
+  <Layer patchId="microsoft.gm98.msb000.pc049" gain="-18" pan="0.10" transpose="0" mute="0" solo="0" fx0="0" fx1="0" fx2="0" fx3="0" />
+  <Layer patchId="" gain="-9" pan="0" transpose="0" mute="0" solo="0" fx0="0" fx1="0" fx2="0" fx3="0" />
+  <Layer patchId="" gain="-9" pan="0" transpose="0" mute="0" solo="0" fx0="0" fx1="0" fx2="0" fx3="0" />
+  <Layer patchId="" gain="-9" pan="0" transpose="0" mute="0" solo="0" fx0="0" fx1="0" fx2="0" fx3="0" />
+  <Layer patchId="" gain="-9" pan="0" transpose="0" mute="0" solo="0" fx0="0" fx1="0" fx2="0" fx3="0" />
+  <Layer patchId="" gain="-9" pan="0" transpose="0" mute="0" solo="0" fx0="0" fx1="0" fx2="0" fx3="0" />
+  <Layer patchId="" gain="-9" pan="0" transpose="0" mute="0" solo="0" fx0="0" fx1="0" fx2="0" fx3="0" />
+  <MasterEffect type="1" amount="0.30" />
+  <MasterEffect type="0" amount="0.30" />
+  <MasterEffect type="0" amount="0.30" />
+  <MasterEffect type="0" amount="0.30" />
+</QNDProgram>

@@ -1,0 +1,109 @@
+{
+  "pins": {
+    "google/fonts": "92345ac0dbb28d27dbd32f3a782e84c55eaac214",
+    "adobe-fonts/source-sans": "87b37a2daaed80fcb8e8ccb0085c4d72ddade12e"
+  },
+  "files": [
+    {
+      "file": "Cinzel.ttf",
+      "source": "https://raw.githubusercontent.com/google/fonts/92345ac0dbb28d27dbd32f3a782e84c55eaac214/ofl/cinzel/Cinzel%5Bwght%5D.ttf",
+      "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34",
+      "bytes": 125468,
+      "family": "Cinzel",
+      "romneziaGlyphCoverage": true,
+      "axes": {
+        "wght": [
+          400.0,
+          400.0,
+          900.0
+        ]
+      }
+    },
+    {
+      "file": "cinzel-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/92345ac0dbb28d27dbd32f3a782e84c55eaac214/ofl/cinzel/OFL.txt",
+      "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83",
+      "bytes": 4383
+    },
+    {
+      "file": "Fraunces.ttf",
+      "source": "https://raw.githubusercontent.com/google/fonts/92345ac0dbb28d27dbd32f3a782e84c55eaac214/ofl/fraunces/Fraunces%5BSOFT%2CWONK%2Copsz%2Cwght%5D.ttf",
+      "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+      "bytes": 360440,
+      "family": "Fraunces",
+      "romneziaGlyphCoverage": true,
+      "axes": {
+        "opsz": [
+          9.0,
+          9.0,
+          144.0
+        ],
+        "wght": [
+          100.0,
+          900.0,
+          900.0
+        ],
+        "SOFT": [
+          0.0,
+          0.0,
+          100.0
+        ],
+        "WONK": [
+          0.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "file": "fraunces-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/92345ac0dbb28d27dbd32f3a782e84c55eaac214/ofl/fraunces/OFL.txt",
+      "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+      "bytes": 4391
+    },
+    {
+      "file": "Silkscreen-Bold.ttf",
+      "source": "https://raw.githubusercontent.com/google/fonts/92345ac0dbb28d27dbd32f3a782e84c55eaac214/ofl/silkscreen/Silkscreen-Bold.ttf",
+      "sha256": "768476aa712d4f5c3e18d3bce80f980a8bd3f72b7094d22ec5e768df3acfed61",
+      "bytes": 30632,
+      "family": "Silkscreen",
+      "romneziaGlyphCoverage": true
+    },
+    {
+      "file": "Silkscreen-Regular.ttf",
+      "source": "https://raw.githubusercontent.com/google/fonts/92345ac0dbb28d27dbd32f3a782e84c55eaac214/ofl/silkscreen/Silkscreen-Regular.ttf",
+      "sha256": "c845473330b94c2079ce9af01c51ac8ba2d99c24f4d14c039843bbb8e642ebd8",
+      "bytes": 32220,
+      "family": "Silkscreen",
+      "romneziaGlyphCoverage": true
+    },
+    {
+      "file": "silkscreen-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/92345ac0dbb28d27dbd32f3a782e84c55eaac214/ofl/silkscreen/OFL.txt",
+      "sha256": "86c5e9c9382cdcc5948704fdfe60f2aa164a719746931219a42736ecd9cefbd3",
+      "bytes": 4394
+    },
+    {
+      "file": "SourceSans3-Regular.otf",
+      "source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/87b37a2daaed80fcb8e8ccb0085c4d72ddade12e/OTF/SourceSans3-Regular.otf",
+      "sha256": "08df266400933d3178d081a45f94a08814c3e55b4b7dd2e0ff69cb1329f13ab6",
+      "bytes": 334924,
+      "family": "Source Sans 3",
+      "romneziaGlyphCoverage": true
+    },
+    {
+      "file": "SourceSans3-Semibold.otf",
+      "source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/87b37a2daaed80fcb8e8ccb0085c4d72ddade12e/OTF/SourceSans3-Semibold.otf",
+      "sha256": "36f1cd2c344aa3109e64429bce41a41e4b2b923beb2db19b8dbf9bb56f05a4f9",
+      "bytes": 339636,
+      "family": "Source Sans 3 Semibold",
+      "romneziaGlyphCoverage": true
+    },
+    {
+      "file": "source-sans-OFL.txt",
+      "source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/87b37a2daaed80fcb8e8ccb0085c4d72ddade12e/LICENSE.md",
+      "sha256": "56af9b9c6715597e458284a474dc118a50a4150e9d547c70f7b4a33c3e6a9328",
+      "bytes": 4486
+    }
+  ]
+}

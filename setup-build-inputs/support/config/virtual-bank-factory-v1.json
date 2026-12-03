@@ -1,0 +1,519 @@
+{
+  "patches": [
+    {
+      "bankMsb": 0,
+      "id": "roland.vsc32.sc55.msb000.pc049",
+      "profile": 0,
+      "programZeroBased": 48,
+      "tone": 103,
+      "zones": [
+        {
+          "asset": "vsc-wave-0-0006daa9",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 127,
+          "keyHigh": 55,
+          "keyLow": 0,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 956,
+          "rootKey": 57,
+          "sample": 261,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 61
+        },
+        {
+          "asset": "vsc-wave-0-000701a5",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 127,
+          "keyHigh": 83,
+          "keyLow": 56,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 959,
+          "rootKey": 71,
+          "sample": 262,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 61
+        },
+        {
+          "asset": "vsc-wave-0-00072e53",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 117,
+          "keyHigh": 127,
+          "keyLow": 84,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 1109,
+          "rootKey": 88,
+          "sample": 263,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 61
+        }
+      ]
+    },
+    {
+      "bankMsb": 0,
+      "id": "roland.vsc32.sc55.msb000.pc053",
+      "profile": 0,
+      "programZeroBased": 52,
+      "tone": 110,
+      "zones": [
+        {
+          "asset": "vsc-wave-0-00089397",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 127,
+          "keyHigh": 85,
+          "keyLow": 0,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 825,
+          "rootKey": 68,
+          "sample": 287,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 68
+        },
+        {
+          "asset": "vsc-wave-0-00081e14",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 127,
+          "keyHigh": 127,
+          "keyLow": 86,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 1040,
+          "rootKey": 86,
+          "sample": 284,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 68
+        }
+      ]
+    },
+    {
+      "bankMsb": 0,
+      "id": "roland.vsc32.sc88.msb000.pc046",
+      "profile": 1,
+      "programZeroBased": 45,
+      "tone": 160,
+      "zones": [
+        {
+          "asset": "vsc-wave-1-000b7a95",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 123,
+          "keyHigh": 88,
+          "keyLow": 0,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 860,
+          "rootKey": 71,
+          "sample": 386,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 87
+        },
+        {
+          "asset": "vsc-wave-1-000b844f",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 123,
+          "keyHigh": 127,
+          "keyLow": 89,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 1030,
+          "rootKey": 96,
+          "sample": 387,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 87
+        }
+      ]
+    },
+    {
+      "bankMsb": 0,
+      "id": "roland.vsc32.sc88pro.msb000.pc005",
+      "profile": 2,
+      "programZeroBased": 4,
+      "tone": 13,
+      "zones": [
+        {
+          "asset": "vsc-wave-2-000255cb",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 127,
+          "keyHigh": 46,
+          "keyLow": 0,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 1122,
+          "rootKey": 49,
+          "sample": 24,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 4
+        },
+        {
+          "asset": "vsc-wave-2-0002599e",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 127,
+          "keyHigh": 66,
+          "keyLow": 47,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 1157,
+          "rootKey": 56,
+          "sample": 25,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 4
+        },
+        {
+          "asset": "vsc-wave-2-00025cf7",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 127,
+          "keyHigh": 80,
+          "keyLow": 67,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 948,
+          "rootKey": 67,
+          "sample": 26,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 4
+        },
+        {
+          "asset": "vsc-wave-2-00025eab",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 127,
+          "keyHigh": 93,
+          "keyLow": 81,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 995,
+          "rootKey": 80,
+          "sample": 27,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 4
+        },
+        {
+          "asset": "vsc-wave-2-000260ad",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 127,
+          "keyHigh": 127,
+          "keyLow": 94,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 1122,
+          "rootKey": 97,
+          "sample": 28,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 4
+        }
+      ]
+    },
+    {
+      "bankMsb": 0,
+      "id": "roland.vsc32.sc88pro.msb000.pc089",
+      "profile": 2,
+      "programZeroBased": 88,
+      "tone": 525,
+      "zones": [
+        {
+          "asset": "vsc-wave-2-0003eb47",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 112,
+          "keyHigh": 71,
+          "keyLow": 0,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 1060,
+          "rootKey": 53,
+          "sample": 99,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 20
+        },
+        {
+          "asset": "vsc-wave-2-000400b3",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 122,
+          "keyHigh": 105,
+          "keyLow": 72,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 902,
+          "rootKey": 81,
+          "sample": 100,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 20
+        },
+        {
+          "asset": "vsc-wave-2-0002d01d",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 127,
+          "keyHigh": 127,
+          "keyLow": 106,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 988,
+          "rootKey": 94,
+          "sample": 41,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 20
+        }
+      ]
+    },
+    {
+      "bankMsb": 0,
+      "id": "roland.vsc32.sc88pro.msb000.pc090",
+      "profile": 2,
+      "programZeroBased": 89,
+      "tone": 529,
+      "zones": [
+        {
+          "asset": "vsc-wave-2-001c7a48",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 127,
+          "keyHigh": 63,
+          "keyLow": 0,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 1061,
+          "rootKey": 74,
+          "sample": 711,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 193
+        },
+        {
+          "asset": "vsc-wave-2-001c7a48",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 102,
+          "keyHigh": 104,
+          "keyLow": 64,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 1061,
+          "rootKey": 74,
+          "sample": 712,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 193
+        },
+        {
+          "asset": "vsc-wave-2-001c90ee",
+          "attackEnd": 0,
+          "fineVolumeWord": 1024,
+          "gainByte": 127,
+          "keyHigh": 127,
+          "keyLow": 105,
+          "loopMode": 0,
+          "partial": 0,
+          "pitchWord": 976,
+          "rootKey": 86,
+          "sample": 713,
+          "velocityHigh": 127,
+          "velocityLow": 1,
+          "zone": 193
+        }
+      ]
+    }
+  ],
+  "schema": 1,
+  "vscWaves": [
+    {
+      "frames": 9961,
+      "id": "vsc-wave-0-0006daa9",
+      "loop": {
+        "end": 9960,
+        "start": 250
+      },
+      "offset": 449193,
+      "profile": 0
+    },
+    {
+      "frames": 11419,
+      "id": "vsc-wave-0-000701a5",
+      "loop": {
+        "end": 11418,
+        "start": 146
+      },
+      "offset": 459173,
+      "profile": 0
+    },
+    {
+      "frames": 7547,
+      "id": "vsc-wave-0-00072e53",
+      "loop": {
+        "end": 7546,
+        "start": 135
+      },
+      "offset": 470611,
+      "profile": 0
+    },
+    {
+      "frames": 9589,
+      "id": "vsc-wave-0-00081e14",
+      "loop": {
+        "end": 9588,
+        "start": 81
+      },
+      "offset": 531988,
+      "profile": 0
+    },
+    {
+      "frames": 12401,
+      "id": "vsc-wave-0-00089397",
+      "loop": {
+        "end": 12400,
+        "start": 3688
+      },
+      "offset": 562071,
+      "profile": 0
+    },
+    {
+      "frames": 2471,
+      "id": "vsc-wave-1-000b7a95",
+      "loop": {
+        "end": 2470,
+        "start": 2072
+      },
+      "offset": 752277,
+      "profile": 1
+    },
+    {
+      "frames": 686,
+      "id": "vsc-wave-1-000b844f",
+      "loop": {
+        "end": 685,
+        "start": 548
+      },
+      "offset": 754767,
+      "profile": 1
+    },
+    {
+      "frames": 960,
+      "id": "vsc-wave-2-000255cb",
+      "loop": {
+        "end": 959,
+        "start": 799
+      },
+      "offset": 153035,
+      "profile": 2
+    },
+    {
+      "frames": 838,
+      "id": "vsc-wave-2-0002599e",
+      "loop": {
+        "end": 837,
+        "start": 730
+      },
+      "offset": 154014,
+      "profile": 2
+    },
+    {
+      "frames": 417,
+      "id": "vsc-wave-2-00025cf7",
+      "loop": {
+        "end": 416,
+        "start": 360
+      },
+      "offset": 154871,
+      "profile": 2
+    },
+    {
+      "frames": 495,
+      "id": "vsc-wave-2-00025eab",
+      "loop": {
+        "end": 494,
+        "start": 441
+      },
+      "offset": 155307,
+      "profile": 2
+    },
+    {
+      "frames": 114,
+      "id": "vsc-wave-2-000260ad",
+      "loop": {
+        "end": 113,
+        "start": 103
+      },
+      "offset": 155821,
+      "profile": 2
+    },
+    {
+      "frames": 350,
+      "id": "vsc-wave-2-0002d01d",
+      "loop": {
+        "end": 349,
+        "start": 290
+      },
+      "offset": 184349,
+      "profile": 2
+    },
+    {
+      "frames": 5465,
+      "id": "vsc-wave-2-0003eb47",
+      "loop": {
+        "end": 5464,
+        "start": 3819
+      },
+      "offset": 256839,
+      "profile": 2
+    },
+    {
+      "frames": 3195,
+      "id": "vsc-wave-2-000400b3",
+      "loop": {
+        "end": 3194,
+        "start": 2373
+      },
+      "offset": 262323,
+      "profile": 2
+    },
+    {
+      "frames": 5779,
+      "id": "vsc-wave-2-001c7a48",
+      "loop": {
+        "end": 5778,
+        "start": 398
+      },
+      "offset": 1866312,
+      "profile": 2
+    },
+    {
+      "frames": 3267,
+      "id": "vsc-wave-2-001c90ee",
+      "loop": {
+        "end": 3266,
+        "start": 683
+      },
+      "offset": 1872110,
+      "profile": 2
+    }
+  ]
+}

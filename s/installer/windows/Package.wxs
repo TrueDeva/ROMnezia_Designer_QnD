@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+  <Package Name="ROMnezia Designer QnD" Manufacturer="Gehenna Audio"
+           Version="$(ProductVersion)" Language="1033" ProductCode="*"
+           UpgradeCode="{A132B004-457D-479C-B891-425C88C75CDE}" Scope="perMachine"
+           InstallerVersion="500" Compressed="yes">
+    <SummaryInformation Description="ROMnezia Designer QnD Windows x64 standalone and VST3" />
+    <Property Id="QndPackageFormat" Value="Standalone+VST3" />
+    <MediaTemplate EmbedCab="yes" />
+    <MajorUpgrade DowngradeErrorMessage="A newer version of ROMnezia Designer QnD is already installed."
+                  Schedule="afterInstallInitialize" />
+    <?if "$(QndSetupProjectorSha256)" != "none" ?>
+    <Property Id="QndSetupProjectorSha256" Value="$(QndSetupProjectorSha256)" />
+    <?endif?>
+    <Launch Condition="Installed OR ACTION = &quot;ADMIN&quot; OR (QNDMSVCP AND QNDVCRUNTIME AND QNDVCRUNTIME1)"
+            Message="Install Microsoft Visual C++ Redistributable (x64) from https://aka.ms/vc14/vc_redist.x64.exe and run setup again." />
+
+    <!-- Use the immediately preceding version so exact-floor DLLs match irrespective of resource language. -->
+    <Property Id="QNDMSVCP">
+      <DirectorySearch Id="QndMsvcpSearch" Path="[System64Folder]">
+        <FileSearch Name="msvcp140.dll" MinVersion="$(QndRuntimeFloor)" />
+      </DirectorySearch>
+    </Property>
+    <Property Id="QNDVCRUNTIME">
+      <DirectorySearch Id="QndRuntimeSearch" Path="[System64Folder]">
+        <FileSearch Name="vcruntime140.dll" MinVersion="$(QndRuntimeFloor)" />
+      </DirectorySearch>
+    </Property>
+    <Property Id="QNDVCRUNTIME1">
+      <DirectorySearch Id="QndRuntime1Search" Path="[System64Folder]">
+        <FileSearch Name="vcruntime140_1.dll" MinVersion="$(QndRuntimeFloor)" />
+      </DirectorySearch>
+    </Property>
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="NoticeCompanyFolder" Name="Gehenna2035">
+        <Directory Id="QndInstallFolder" Name="ROMneziaQnD">
+          <Directory Id="QndNoticeFolder" Name="Notices" />
+        </Directory>
+      </Directory>
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder" />
+    <StandardDirectory Id="CommonFiles64Folder">
+      <Directory Id="Vst3Folder" Name="VST3">
+        <Directory Id="QndBundleFolder" Name="ROMneziaDesignerQnD.vst3">
+          <Directory Id="QndBundleContents" Name="Contents">
+            <Directory Id="QndVst3BinaryFolder" Name="x86_64-win" />
+            <Directory Id="QndVst3ResourcesFolder" Name="Resources" />
+          </Directory>
+        </Directory>
+      </Directory>
+    </StandardDirectory>
+
+    <Component Id="QndThirdPartyNoticesComponent" Guid="{7D56BF36-07A0-45EE-9D21-ED78E8878D83}" Directory="QndNoticeFolder">
+      <File Id="QndMuntSha1NoticeFile" Source="!(bindpath.Notices)\Munt-SHA1-Notice.txt" KeyPath="yes" />
+      <File Id="QndLibraryNoticesFile" Source="!(bindpath.Notices)\Third-Party-Library-Notices.txt" />
+      <File Id="QndWixUiNoticeFile" Source="!(bindpath.Notices)\WiXUI-MS-RL-Notice.txt" />
+    </Component>
+
+    <Component Id="QndVst3BinaryComponent" Guid="*" Directory="QndVst3BinaryFolder">
+      <File Id="QndVst3BinaryFile" Source="!(bindpath.Payload)\VST3\ROMneziaDesignerQnD.vst3\Contents\x86_64-win\ROMneziaDesignerQnD.vst3" KeyPath="yes" />
+    </Component>
+    <Component Id="QndVst3InfoComponent" Guid="*" Directory="QndVst3ResourcesFolder">
+      <File Id="QndVst3ModuleInfo" Source="!(bindpath.Payload)\VST3\ROMneziaDesignerQnD.vst3\Contents\Resources\moduleinfo.json" KeyPath="yes" />
+    </Component>
+    <Component Id="QndStandaloneComponent" Guid="*" Directory="QndInstallFolder">
+      <File Id="QndStandaloneFile" Source="!(bindpath.Payload)\Standalone\ROMneziaDesignerQnD.exe" KeyPath="yes">
+        <Shortcut Id="QndStandaloneStartMenu" Directory="ProgramMenuFolder" Name="ROMnezia QnD" Advertise="yes" />
+      </File>
+    </Component>
+
+    <Feature Id="VST3" Title="VST3 instrument" Level="1">
+      <ComponentRef Id="QndVst3BinaryComponent" />
+      <ComponentRef Id="QndVst3InfoComponent" />
+      <ComponentRef Id="QndThirdPartyNoticesComponent" />
+    </Feature>
+    <Feature Id="Standalone" Title="Standalone app" Level="1">
+      <ComponentRef Id="QndStandaloneComponent" />
+    </Feature>
+
+    <ui:WixUI Id="WixUI_Minimal" />
+    <UIRef Id="WixUI_ErrorProgressText" />
+  </Package>
+</Wix>

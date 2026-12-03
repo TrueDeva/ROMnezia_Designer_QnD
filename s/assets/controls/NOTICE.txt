@@ -1,0 +1,8 @@
+Gergely Szalay / Gehenna 2035, 2026. The original artwork follows AGPL-3.0-only. See Application license for the full terms.
+
+Archive grip. Saddle and Console caps with charcoal rubber and satin brass.
+Soundcraft-reference saddle. Original modeled cap based on the Soundcraft KA0348-02.
+Compact EQ. Short black and deep-red saddles for band and output adjustment.
+Study 76 Master. Authored red saddle, smoked glass and phosphor display. Sony metering and Noritake displays informed the design.
+
+The source tree retains the individual notices and render information.

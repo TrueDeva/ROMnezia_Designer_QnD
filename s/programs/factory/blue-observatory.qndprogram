@@ -1,0 +1,14 @@
+<QNDProgram schema="5" name="Blue Observatory" masterTrimVersion="1" masterGain="-24" masterAmpDb="24">
+  <Layer patchId="roland.sc88.sc88-map.msb000.pc090" gain="-5" pan="-0.07" transpose="0" mute="0" solo="0" polarityInverted="0" fx0="0" fx1="0" fx2="0" fx3="0" tva.attack="0" tva.decay="0" tva.release="0" tvf.attack="0" tvf.decay="0" tvf.release="0" tvf.cutoff="0" tvf.resonance="0" />
+  <Layer patchId="roland.vsc32.sc88.msb000.pc046" gain="-27" pan="0.12" transpose="12" mute="0" solo="0" polarityInverted="0" fx0="0" fx1="0" fx2="0" fx3="0" tva.attack="0" tva.decay="0" tva.release="0" tvf.attack="0" tvf.decay="0" tvf.release="0" tvf.cutoff="0" tvf.resonance="0" />
+  <Layer patchId="" gain="0" pan="0" transpose="0" mute="0" solo="0" polarityInverted="0" fx0="0" fx1="0" fx2="0" fx3="0" tva.attack="0" tva.decay="0" tva.release="0" tvf.attack="0" tvf.decay="0" tvf.release="0" tvf.cutoff="0" tvf.resonance="0" />
+  <Layer patchId="" gain="0" pan="0" transpose="0" mute="0" solo="0" polarityInverted="0" fx0="0" fx1="0" fx2="0" fx3="0" tva.attack="0" tva.decay="0" tva.release="0" tvf.attack="0" tvf.decay="0" tvf.release="0" tvf.cutoff="0" tvf.resonance="0" />
+  <Layer patchId="" gain="0" pan="0" transpose="0" mute="0" solo="0" polarityInverted="0" fx0="0" fx1="0" fx2="0" fx3="0" tva.attack="0" tva.decay="0" tva.release="0" tvf.attack="0" tvf.decay="0" tvf.release="0" tvf.cutoff="0" tvf.resonance="0" />
+  <Layer patchId="" gain="0" pan="0" transpose="0" mute="0" solo="0" polarityInverted="0" fx0="0" fx1="0" fx2="0" fx3="0" tva.attack="0" tva.decay="0" tva.release="0" tvf.attack="0" tvf.decay="0" tvf.release="0" tvf.cutoff="0" tvf.resonance="0" />
+  <Layer patchId="" gain="0" pan="0" transpose="0" mute="0" solo="0" polarityInverted="0" fx0="0" fx1="0" fx2="0" fx3="0" tva.attack="0" tva.decay="0" tva.release="0" tvf.attack="0" tvf.decay="0" tvf.release="0" tvf.cutoff="0" tvf.resonance="0" />
+  <Layer patchId="" gain="0" pan="0" transpose="0" mute="0" solo="0" polarityInverted="0" fx0="0" fx1="0" fx2="0" fx3="0" tva.attack="0" tva.decay="0" tva.release="0" tvf.attack="0" tvf.decay="0" tvf.release="0" tvf.cutoff="0" tvf.resonance="0" />
+  <MasterEffect type="9" amount="0.12" />
+  <MasterEffect type="0" amount="0" />
+  <MasterEffect type="0" amount="0" />
+  <MasterEffect type="0" amount="0" />
+</QNDProgram>

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "input_tree_sha256": "995047e13e8cc10f6e676d0904977889d6b71fafadcd64c84bb5edf678460b6f",
+  "input_tree_without_shadowed_tables_sha256": "93b282cbaa1239fbe4fcbe264f3989a490c50f98ab5a0ba841b094edfed227c9",
+  "input_tree_owner_voice_tables_sha256": "def70854170f0c219d0e526b22cd936e09c0731222fa4cf0ead1e297294f30cd",
+  "source_commit": "de7e88c29af8d6f1d7bbcd1609968abfe3304c31",
+  "fix_receipt": "vsc32-fidelity-20261008/fix-status-receipt.json",
+  "scope": "Native common and VSC32 production C++/headers/tables; no original module execution",
+  "namespace": "qnd_vsc32_native::adel"
+}
