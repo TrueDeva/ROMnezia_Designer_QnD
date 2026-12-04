@@ -13,7 +13,7 @@ import subprocess
 import sys
 
 
-SOURCE = Path(__file__).resolve().parent / "s"
+SOURCE = Path(__file__).resolve().parents[1]
 MANUAL = SOURCE / "docs/manual/ROMnezia-QnD-1.0-User-Manual.pdf"
 RELEASE = Path("b/ROMneziaDesignerQnD_artefacts/Release")
 NATIVE = (
@@ -126,10 +126,10 @@ def main():
     if args.jobs < 1:
         parser.error("--jobs must be positive.")
     if not MANUAL.is_file():
-        parser.error("Extract the complete source archive with s/ beside this script.")
+        parser.error("Use the complete source checkout with CMakeLists.txt and docs/manual/.")
     output = args.output.resolve()
-    if output.is_relative_to(SOURCE):
-        parser.error("Use an output directory outside s/.")
+    if output == SOURCE:
+        parser.error("Use a build output directory separate from the checkout root.")
     try:
         map_root = Path(os.path.commonpath((SOURCE, output)))
     except ValueError:

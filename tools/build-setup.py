@@ -11,9 +11,10 @@ import sys
 from zipfile import ZipFile
 
 
-ROOT = Path(__file__).resolve().parent
-SOURCE = ROOT / "setup-source"
-INPUTS = ROOT / "setup-build-inputs"
+ROOT = Path(__file__).resolve().parents[1]
+SETUP = ROOT / "setup"
+SOURCE = SETUP / "source"
+INPUTS = SETUP / "payload-inputs"
 PROJECTOR = "support/tools/QndSc55CacheProjection.exe"
 MSI_INDEX = SOURCE / "installer/windows/nsis/LegacyPackages.json"
 
@@ -117,8 +118,8 @@ def main():
         parser.error("Choose a new output directory.")
     if not args.prepare_only and (not args.compiler or not args.dotnet):
         parser.error("Specify NSIS makensis.exe and install or specify the .NET SDK.")
-    lock = read_json(ROOT / "setup-build-lock.json")
-    runtime_lock = ROOT / "setup-runtime-lock.json"
+    lock = read_json(SETUP / "build-lock.json")
+    runtime_lock = SETUP / "runtime-lock.json"
     check(runtime_lock, lock["runtimeLockSha256"])
     prepared = output / "inputs"
     for relative, expected in lock["supportFiles"].items():

@@ -1,2 +1,2 @@
-# Preserve the release source manifest bytes on checkout.
+# Keep the bytes in the corresponding-source manifest on checkout.
 * -text -filter -ident -working-tree-encoding

@@ -4,13 +4,13 @@ The Python generator contains the manual's editable text and layout. The capture
 images retain exactly the pixels used in the distributed PDF. Unused areas of
 partially used screenshots have been blanked. Image metadata was discarded.
 
-From the extracted source archive on Windows, install ReportLab and Pillow
+From the repository root on Windows, install ReportLab and Pillow
 and build to a new file.
 
     python -m pip install reportlab==4.4.9 Pillow==13.0.0
-    python manual-source/build_user_manual.py ROMnezia-QnD-1.0.1-User-Manual-rebuilt.pdf
+    python manual/build_user_manual.py ROMnezia-QnD-1.0.1-User-Manual-rebuilt.pdf
 
-The generator reads Fraunces and Cinzel from the archive's s/assets/fonts
+The generator reads Fraunces and Cinzel from the repository's assets/fonts
 directory and three Segoe UI font faces from Windows. Use --fonts or
 --system-fonts to point to a different directory containing the same faces.
 The system fonts come from Windows. The archive does not carry copies.

@@ -14,7 +14,7 @@ from reportlab.platypus import Paragraph
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("output", type=Path, help="Destination PDF")
-parser.add_argument("--fonts", type=Path, default=Path(__file__).resolve().parents[1] / "s/assets/fonts",
+parser.add_argument("--fonts", type=Path, default=Path(__file__).resolve().parents[1] / "assets/fonts",
                     help="Release font directory containing Fraunces.ttf and Cinzel.ttf")
 parser.add_argument("--system-fonts", type=Path, default=Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts",
                     help="Windows fonts directory containing the Segoe UI faces")
