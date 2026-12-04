@@ -6,6 +6,8 @@
 
 ROMnézia Designer QnD is a historically inspired ROMpler by Gergely Szalay, released under Gehenna Audio. Play familiar MIDI tones or layer up to eight sounds and shape them with the onboard effects.
 
+**OpenAI Codex** collaborated on research, development and verification.
+
 **Windows 11 x64 · Standalone and VST3**
 
 - **Downloads.** Windows Setup, the matching source ZIP and SHA-256 checksums. [GitHub Releases](https://github.com/TrueDeva/ROMnezia_Designer_QnD/releases)
