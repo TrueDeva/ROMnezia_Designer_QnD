@@ -1,10 +1,28 @@
 # ROMnézia Designer QnD
 
+> The MIDI cheese just grew mold.
+>
+> Should work as unintended.
+
 ROMnézia Designer QnD is a historically inspired ROMpler by Gergely Szalay, released under Gehenna Audio. Play familiar MIDI tones or layer up to eight sounds and shape them with the onboard effects.
 
-## Windows downloads
+**Windows 11 x64 · Standalone and VST3**
 
-The Windows 11 x64 installer, user manual, corresponding source ZIP and SHA-256 checksums are available from [GitHub Releases](https://github.com/TrueDeva/ROMnezia_Designer_QnD/releases). Setup installs the standalone instrument and VST3 and can prepare a sound library from your own supported original sound files.
+- **Downloads.** Windows Setup, the matching source ZIP and SHA-256 checksums. [GitHub Releases](https://github.com/TrueDeva/ROMnezia_Designer_QnD/releases)
+- **User manual.** Setup, Audio-Warhol, the interface and library management. [Read the 1.0.1 manual](docs/manual/ROMnezia-QnD-1.0-User-Manual.pdf)
+
+## Get started
+
+1. Open Setup and choose **Install ROMnézia QnD and prepare sounds**. You supply the original sound files. Choose **View required files** for supported versions and hashes, then scan beside Setup or choose your originals folder.
+2. Choose **Approximation** for a familiar sound or **Audio-Warhol** to leave out parts of the sound during fitting. Hold the noise button for one second to create your starting noise. Audition the previews before choosing where to save the library.
+3. In Audio-Warhol, **Standard** is the comparison reference. Playing **Light**, **Medium**, or **Collapse** selects the strength Setup will generate. Continue with **Choose library location**, then review your settings.
+4. Launch standalone or load the VST3 in your DAW. Open **Presets** to explore the Designer programs and Roadside Bureau, or drag tones from the **Tone Library** into your own layers.
+
+## Keep your sound library
+
+Setup fits high-resolution noise to the original sounds, then downsamples the result for playback. A fresh preparation can sound different. Keep the **full prepared library, its receipts, and the matching Setup.exe**. Use that same library when reopening a DAW project to recall the sounds you originally heard.
+
+To create another library, rerun Setup and choose **Prepare sound library**. To switch between prepared libraries, open **Settings → Change library**. Once verification finishes, quit and reopen standalone. In a DAW, save the project, then close and reopen it.
 
 ## Source and build
 
@@ -18,8 +36,12 @@ The Windows 11 x64 installer, user manual, corresponding source ZIP and SHA-256 
 | [tools/](tools/) | Entry points for the native and Windows Setup builds. |
 | [docs/](docs/) | User, build and licensing documentation. |
 
-Start with the [native build guide](docs/build-native.md) and [Setup build guide](docs/build-setup.md). The [corresponding source notes](docs/corresponding-source.md) and [source manifest](SOURCE-MANIFEST.json) identify the exact 1.0.1 installer and explain how this Git layout relates to its source ZIP.
+- Build the standalone, VST3 and preparation helper. [Native build guide](docs/build-native.md)
+- Rebuild Windows Setup. [Setup build guide](docs/build-setup.md)
+- Check which source corresponds to the 1.0.1 installer. [Corresponding source notes](docs/corresponding-source.md) · [Source manifest](SOURCE-MANIFEST.json)
 
-## License
+## Support and license
 
-QnD is licensed under the [GNU Affero General Public License v3.0 only](LICENSE). See [third-party notices](docs/THIRD-PARTY.md) and the component license files for the terms of bundled dependencies.
+Support is community-based. For a bug report, include the QnD version, your Windows and DAW versions, the tone or preset, and the shortest steps to reproduce it. Setup lists supported original files and hashes. Original ROMs, sound files and synth modules are supplied by the user. [GitHub Issues](https://github.com/TrueDeva/ROMnezia_Designer_QnD/issues)
+
+QnD is licensed under GNU AGPL-3.0-only. Separate terms apply to bundled dependencies. The notices are also available in Setup and under **About → Licenses & Notices**. [Application license](LICENSE) · [Third-party notices](docs/THIRD-PARTY.md)
